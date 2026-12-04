@@ -2,24 +2,27 @@ import java.util.Scanner;
 
 public class e20SistemaFacturacion {
     public static void main(String[] args) {
-        Scanner scanner = new Scanner(System.in);
         // Definicion de variables
-        int facturas = 0, i, contRegistro, contValidos = 0, contRechazados = 0;
-        double registro = 0, impuesto = 0, sumaImpuestos = 0, sumaParcial, sumaGeneral = 0;
-        double mayorGeneral = -1, menorGeneral = 10001, promParcial, promGeneral = 0;
+        Scanner scanner = new Scanner(System.in);
+        int facturas = 0, i, contRegistro, contValidos, contRechazados;
+        float registro = 0.0f, impuesto = 0.0f, sumaImpuestos = 0.0f, sumaParcial, sumaGeneral = 0.0f;
+        float mayorGeneral, menorGeneral, promParcial, promGeneral;
         boolean correcto, registroValido;
         char repetir;
+
+        // Proceso
         do {
-            // Proceso
-            sumaGeneral = 0;
-            sumaImpuestos = 0;
+            sumaGeneral = 0.0f;
+            sumaImpuestos = 0.0f;
             contValidos = 0;
             contRechazados = 0;
-            mayorGeneral = -1;
-            menorGeneral = 10001;
+            mayorGeneral = -1.0f;
+            menorGeneral = 10001.0f;
             correcto = false;
+
             while (correcto == false) {
                 try {
+                    System.out.println("=== MENU SISTEMA DE FACTURACION ===");
                     System.out.println("Ingrese la cantidad de facturas a procesar ");
                     facturas = scanner.nextInt();
                     if (facturas > 0) {
@@ -32,19 +35,20 @@ public class e20SistemaFacturacion {
                     scanner.nextLine();
                 }
             }
+
             for (i = 1; i <= facturas; i++) {
-                sumaParcial = 0;
+                sumaParcial = 0.0f;
                 System.out.println("Factura #" + i);
                 for (contRegistro = 1; contRegistro <= 5; contRegistro++) {
                     registroValido = false;
                     while (!registroValido) {
                         try {
                             System.out.println("Ingrese el registro a procesar " + contRegistro);
-                            registro = scanner.nextDouble();
+                            registro = scanner.nextFloat();
                             if (registro >= 1 && registro <= 10000) {
                                 registroValido = true;
                                 contValidos = contValidos + 1;
-                                impuesto = registro * 0.15;
+                                impuesto = registro * 0.15f;
                                 sumaImpuestos = sumaImpuestos + impuesto;
                                 sumaParcial = sumaParcial + registro;
                                 sumaGeneral = sumaGeneral + registro;
@@ -71,6 +75,7 @@ public class e20SistemaFacturacion {
                                         System.out.println("Factura Corporativa (IVA: $" + impuesto + ")");
                                     }
                                 }
+
                                 if (registro > mayorGeneral) {
                                     mayorGeneral = registro;
                                 }
@@ -93,6 +98,7 @@ public class e20SistemaFacturacion {
                 System.out.println("Total parcial Factura #" + i + " : $" + sumaParcial);
                 System.out.println("Promedio parcial Factura #" + i + " : $" + promParcial);
             }
+
             // Presentacion general
             promGeneral = sumaGeneral / contValidos;
             System.out.println("Total procesado en dolares $" + sumaGeneral);
@@ -103,6 +109,7 @@ public class e20SistemaFacturacion {
             System.out.println("Promedio general $" + promGeneral);
             System.out.println("MAYOR VALOR $" + mayorGeneral);
             System.out.println("Menor valor $" + menorGeneral);
+
             if (promGeneral <= 1000) {
                 System.out.println("Clasificacion final: Facturacion comercial baja");
             } else if (promGeneral <= 5000) {
@@ -110,6 +117,7 @@ public class e20SistemaFacturacion {
             } else {
                 System.out.println("Clasificacion final: Facturacion comercial corporativa");
             }
+
             do {
                 System.out.println("¿Desea realizar otro procesamiento completo? (S/N): ");
                 repetir = scanner.next().toUpperCase().charAt(0);
@@ -117,7 +125,9 @@ public class e20SistemaFacturacion {
                     System.out.println("Error: Solo puede ingresar S o N.");
                 }
             } while (repetir != 'S' && repetir != 'N');
+
         } while (repetir == 'S');
+
         System.out.println("Programa finalizado.");
         scanner.close();
     }

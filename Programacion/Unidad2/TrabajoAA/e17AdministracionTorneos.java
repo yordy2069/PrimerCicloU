@@ -2,23 +2,25 @@ import java.util.Scanner;
 
 public class e17AdministracionTorneos {
     public static void main(String[] args) {
-        Scanner scanner = new Scanner(System.in);
         // Definicion de variables
-        int participantes = 0, i, contRegistro, contValidos = 0, contRechazados = 0;
-        double registro = 0, sumaParcial, sumaGeneral = 0, mayorGeneral = -1, menorGeneral = 501;
-        double promParcial, promGeneral = 0;
+        Scanner scanner = new Scanner(System.in);
+        int participantes = 0, i, contRegistro, contValidos, contRechazados;
+        float registro = 0.0f, sumaParcial, sumaGeneral = 0.0f, mayorGeneral, menorGeneral, promParcial, promGeneral;
         boolean correcto, registroValido;
         char repetir;
+
+        // Proceso
         do {
-            // Proceso
-            sumaGeneral = 0;
+            sumaGeneral = 0.0f;
             contValidos = 0;
             contRechazados = 0;
-            mayorGeneral = -1;
-            menorGeneral = 501;
+            mayorGeneral = -1.0f;
+            menorGeneral = 501.0f;
             correcto = false;
+
             while (correcto == false) {
                 try {
+                    System.out.println("=== MENU ADMINISTRACION DE TORNEOS DEPORTIVOS ===");
                     System.out.println("Ingrese la cantidad de participantes a procesar ");
                     participantes = scanner.nextInt();
                     if (participantes > 0) {
@@ -31,15 +33,16 @@ public class e17AdministracionTorneos {
                     scanner.nextLine();
                 }
             }
+
             for (i = 1; i <= participantes; i++) {
-                sumaParcial = 0;
+                sumaParcial = 0.0f;
                 System.out.println("Participante #" + i);
                 for (contRegistro = 1; contRegistro <= 5; contRegistro++) {
                     registroValido = false;
                     while (!registroValido) {
                         try {
                             System.out.println("Ingrese el registro a procesar " + contRegistro);
-                            registro = scanner.nextDouble();
+                            registro = scanner.nextFloat();
                             if (registro >= 0 && registro <= 500) {
                                 registroValido = true;
                                 contValidos = contValidos + 1;
@@ -65,6 +68,7 @@ public class e17AdministracionTorneos {
                                         System.out.println("Desempeno Alto");
                                     }
                                 }
+
                                 if (registro > mayorGeneral) {
                                     mayorGeneral = registro;
                                 }
@@ -87,6 +91,7 @@ public class e17AdministracionTorneos {
                 System.out.println("Total parcial Participante #" + i + " : " + sumaParcial + " puntos");
                 System.out.println("Promedio parcial Participante #" + i + " : " + promParcial + " puntos");
             }
+
             // Presentacion general
             promGeneral = sumaGeneral / contValidos;
             System.out.println("Total procesado en puntos " + sumaGeneral);
@@ -95,6 +100,7 @@ public class e17AdministracionTorneos {
             System.out.println("Promedio general " + promGeneral);
             System.out.println("MAYOR VALOR " + mayorGeneral);
             System.out.println("Menor valor " + menorGeneral);
+
             if (promGeneral <= 170) {
                 System.out.println("Clasificacion final: Desempeno deportivo bajo");
             } else if (promGeneral <= 350) {
@@ -102,6 +108,7 @@ public class e17AdministracionTorneos {
             } else {
                 System.out.println("Clasificacion final: Desempeno deportivo sobresaliente");
             }
+
             do {
                 System.out.println("¿Desea realizar otro procesamiento completo? (S/N): ");
                 repetir = scanner.next().toUpperCase().charAt(0);
@@ -109,7 +116,9 @@ public class e17AdministracionTorneos {
                     System.out.println("Error: Solo puede ingresar S o N.");
                 }
             } while (repetir != 'S' && repetir != 'N');
+
         } while (repetir == 'S');
+
         System.out.println("Programa finalizado.");
         scanner.close();
     }

@@ -2,23 +2,25 @@ import java.util.Scanner;
 
 public class e14GestionBiblioteca {
     public static void main(String[] args) {
-        Scanner scanner = new Scanner(System.in);
         // Definicion de variables
-        int lectores = 0, i, contRegistro, contValidos = 0, contRechazados = 0;
-        double registro = 0, sumaParcial, sumaGeneral = 0, mayorGeneral = -1, menorGeneral = 31;
-        double promParcial, promGeneral = 0;
+        Scanner scanner = new Scanner(System.in);
+        int lectores = 0, i, contRegistro, contValidos, contRechazados;
+        float registro = 0.0f, sumaParcial, sumaGeneral = 0.0f, mayorGeneral, menorGeneral, promParcial, promGeneral;
         boolean correcto, registroValido;
         char repetir;
+
+        // Proceso
         do {
-            // Proceso
-            sumaGeneral = 0;
+            sumaGeneral = 0.0f;
             contValidos = 0;
             contRechazados = 0;
-            mayorGeneral = -1;
-            menorGeneral = 31;
+            mayorGeneral = -1.0f;
+            menorGeneral = 31.0f;
             correcto = false;
+
             while (correcto == false) {
                 try {
+                    System.out.println("=== MENU GESTION DE BIBLIOTECA ===");
                     System.out.println("Ingrese la cantidad de lectores a procesar ");
                     lectores = scanner.nextInt();
                     if (lectores > 0) {
@@ -31,15 +33,16 @@ public class e14GestionBiblioteca {
                     scanner.nextLine();
                 }
             }
+
             for (i = 1; i <= lectores; i++) {
-                sumaParcial = 0;
+                sumaParcial = 0.0f;
                 System.out.println("Lector #" + i);
                 for (contRegistro = 1; contRegistro <= 5; contRegistro++) {
                     registroValido = false;
                     while (!registroValido) {
                         try {
                             System.out.println("Ingrese el registro a procesar " + contRegistro);
-                            registro = scanner.nextDouble();
+                            registro = scanner.nextFloat();
                             if (registro >= 0 && registro <= 30) {
                                 registroValido = true;
                                 contValidos = contValidos + 1;
@@ -65,6 +68,7 @@ public class e14GestionBiblioteca {
                                         System.out.println("Prestamo Alto");
                                     }
                                 }
+
                                 if (registro > mayorGeneral) {
                                     mayorGeneral = registro;
                                 }
@@ -87,6 +91,7 @@ public class e14GestionBiblioteca {
                 System.out.println("Total parcial Lector #" + i + " : " + sumaParcial + " libros");
                 System.out.println("Promedio parcial Lector #" + i + " : " + promParcial + " libros");
             }
+
             // Presentacion general
             promGeneral = sumaGeneral / contValidos;
             System.out.println("Total procesado en libros " + sumaGeneral);
@@ -95,6 +100,7 @@ public class e14GestionBiblioteca {
             System.out.println("Promedio general " + promGeneral);
             System.out.println("MAYOR VALOR " + mayorGeneral);
             System.out.println("Menor valor " + menorGeneral);
+
             if (promGeneral <= 5) {
                 System.out.println("Clasificacion final: Demanda bibliografica baja");
             } else if (promGeneral <= 18) {
@@ -102,6 +108,7 @@ public class e14GestionBiblioteca {
             } else {
                 System.out.println("Clasificacion final: Demanda bibliografica alta");
             }
+
             do {
                 System.out.println("¿Desea realizar otro procesamiento completo? (S/N): ");
                 repetir = scanner.next().toUpperCase().charAt(0);
@@ -109,7 +116,9 @@ public class e14GestionBiblioteca {
                     System.out.println("Error: Solo puede ingresar S o N.");
                 }
             } while (repetir != 'S' && repetir != 'N');
+
         } while (repetir == 'S');
+
         System.out.println("Programa finalizado.");
         scanner.close();
     }

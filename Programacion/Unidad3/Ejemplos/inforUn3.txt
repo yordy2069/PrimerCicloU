@@ -1,0 +1,6 @@
+ya no main, clases utilitarias
+float.nan 
+this.---
+privat solo puede realizar la clase propia
+consultor, seter and geter
+for ich

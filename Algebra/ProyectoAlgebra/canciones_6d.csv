@@ -1,0 +1,1201 @@
+ID,Titulo,Artista,Genero,Energia,Bailabilidad,Acustica,Valencia,Instrumentalidad,Tempo_Norm
+1,Ciudad Suave #1,Luna Nova,Electronica,0.94,0.76,0.03,0.54,0.73,0.88
+2,Orbita Libre #2,Luna Nova,Urbano/Pop,0.66,0.8,0.18,0.61,0.03,0.71
+3,Viento Libre #3,Nora Vibe,Rock,0.85,0.43,0.18,0.64,0.16,0.73
+4,Horizonte Electrico #4,Nora Vibe,Acustica,0.44,0.4,0.73,0.29,0.3,0.38
+5,Noche Lejano #5,Vortex,Lo-Fi Chill,0.14,0.73,0.63,0.32,0.9,0.52
+6,Pulso Azul #6,Nora Vibe,Electronica,0.93,0.71,0.04,0.62,0.44,0.81
+7,Fuego Libre #7,Solaris,Urbano/Pop,0.76,0.94,0.09,0.72,0.07,0.73
+8,Ciudad Suave #8,Eco Urbano,Rock,0.9,0.51,0.06,0.51,0.21,0.88
+9,Ritmo Intenso #9,Nora Vibe,Acustica,0.36,0.55,0.92,0.35,0.06,0.29
+10,Horizonte Suave #10,Nora Vibe,Lo-Fi Chill,0.37,0.62,0.85,0.29,0.87,0.52
+11,Ciudad Lejano #11,Kairo,Electronica,0.85,0.76,0.09,0.61,0.66,0.97
+12,Sombra Nocturno #12,Nora Vibe,Urbano/Pop,0.9,0.78,0.17,0.86,0.09,0.59
+13,Eco Libre #13,Eco Urbano,Rock,0.76,0.46,0.2,0.54,0.49,0.86
+14,Noche Suave #14,Vortex,Acustica,0.38,0.53,0.8,0.38,0.1,0.2
+15,Ritmo Dorado #15,Vortex,Lo-Fi Chill,0.33,0.6,0.64,0.45,0.95,0.4
+16,Luz Electrico #16,Aura,Electronica,0.94,0.83,0.12,0.71,0.4,0.83
+17,Noche Suave #17,Aura,Urbano/Pop,0.87,0.94,0.13,0.62,0.09,0.79
+18,Fuego Lejano #18,Los Andes,Rock,0.97,0.51,0.03,0.6,0.48,0.65
+19,Viento Azul #19,Boreal,Acustica,0.44,0.58,0.91,0.56,0.26,0.32
+20,Ciudad Nocturno #20,Marea,Lo-Fi Chill,0.37,0.59,0.69,0.23,0.76,0.42
+21,Orbita Perdido #21,Luna Nova,Electronica,0.81,0.86,0.04,0.86,0.79,0.77
+22,Luz Dorado #22,Marea,Urbano/Pop,0.7,0.78,0.28,0.8,0.05,0.75
+23,Sombra Perdido #23,Los Andes,Rock,0.77,0.48,0.09,0.51,0.39,0.8
+24,Ciudad Suave #24,Luna Nova,Acustica,0.27,0.4,0.94,0.36,0.11,0.33
+25,Sombra Electrico #25,Solaris,Lo-Fi Chill,0.24,0.71,0.63,0.52,0.96,0.28
+26,Ciudad Intenso #26,Luna Nova,Electronica,0.98,0.93,0.13,0.57,0.62,0.8
+27,Sombra Eterno #27,Kairo,Urbano/Pop,0.74,0.98,0.12,0.87,0.05,0.66
+28,Ritmo Intenso #28,Marea,Rock,0.79,0.44,0.19,0.56,0.32,0.82
+29,Noche Eterno #29,Eco Urbano,Acustica,0.29,0.58,0.85,0.28,0.2,0.46
+30,Fuego Azul #30,Los Andes,Lo-Fi Chill,0.3,0.52,0.64,0.56,0.81,0.43
+31,Orbita Suave #31,Boreal,Electronica,0.92,0.84,0.05,0.6,0.7,0.83
+32,Horizonte Libre #32,Kairo,Urbano/Pop,0.82,0.82,0.13,0.86,0.02,0.66
+33,Orbita Suave #33,Los Andes,Rock,0.87,0.5,0.04,0.46,0.13,0.67
+34,Horizonte Electrico #34,Marea,Acustica,0.4,0.51,0.87,0.69,0.25,0.2
+35,Viento Dorado #35,Los Andes,Lo-Fi Chill,0.38,0.49,0.64,0.24,0.88,0.33
+36,Orbita Perdido #36,Aura,Electronica,0.84,0.86,0.05,0.7,0.81,0.95
+37,Fuego Libre #37,Solaris,Urbano/Pop,0.66,0.83,0.08,0.94,0.02,0.66
+38,Ritmo Libre #38,Vortex,Rock,0.75,0.37,0.18,0.71,0.32,0.85
+39,Orbita Intenso #39,Kairo,Acustica,0.28,0.31,0.8,0.67,0.34,0.21
+40,Pulso Perdido #40,Nora Vibe,Lo-Fi Chill,0.3,0.56,0.8,0.55,0.98,0.47
+41,Luz Electrico #41,Kairo,Electronica,0.97,0.71,0.11,0.63,0.82,0.94
+42,Ritmo Perdido #42,Solaris,Urbano/Pop,0.69,0.91,0.15,0.61,0.05,0.6
+43,Verano Nocturno #43,Solaris,Rock,0.94,0.61,0.05,0.6,0.26,0.68
+44,Fuego Dorado #44,Aura,Acustica,0.34,0.42,0.97,0.49,0.33,0.23
+45,Horizonte Electrico #45,Eco Urbano,Lo-Fi Chill,0.39,0.53,0.64,0.37,0.92,0.34
+46,Orbita Intenso #46,Los Andes,Electronica,0.87,0.84,0.05,0.78,0.4,0.97
+47,Viento Perdido #47,Aura,Urbano/Pop,0.76,0.97,0.28,0.82,0.07,0.58
+48,Horizonte Intenso #48,Solaris,Rock,0.9,0.45,0.14,0.55,0.18,0.8
+49,Sombra Electrico #49,Eco Urbano,Acustica,0.32,0.42,0.93,0.39,0.11,0.44
+50,Orbita Nocturno #50,Marea,Lo-Fi Chill,0.23,0.65,0.78,0.52,0.98,0.47
+51,Ciudad Suave #51,Solaris,Electronica,0.9,0.86,0.06,0.83,0.74,0.91
+52,Luz Perdido #52,Kairo,Urbano/Pop,0.66,0.81,0.17,0.9,0.02,0.65
+53,Ciudad Azul #53,Nora Vibe,Rock,0.92,0.47,0.09,0.37,0.38,0.87
+54,Fuego Libre #54,Nora Vibe,Acustica,0.2,0.59,0.85,0.27,0.12,0.45
+55,Verano Electrico #55,Marea,Lo-Fi Chill,0.3,0.75,0.81,0.58,0.96,0.43
+56,Ritmo Intenso #56,Boreal,Electronica,0.96,0.84,0.14,0.8,0.61,0.81
+57,Luz Dorado #57,Vortex,Urbano/Pop,0.77,0.81,0.16,0.85,0.03,0.63
+58,Viento Suave #58,Kairo,Rock,0.78,0.46,0.04,0.4,0.27,0.7
+59,Verano Libre #59,Luna Nova,Acustica,0.21,0.43,0.95,0.51,0.26,0.46
+60,Orbita Libre #60,Marea,Lo-Fi Chill,0.1,0.56,0.86,0.54,0.98,0.38
+61,Ritmo Intenso #61,Eco Urbano,Electronica,0.97,0.82,0.05,0.69,0.57,0.91
+62,Sombra Electrico #62,Marea,Urbano/Pop,0.88,0.98,0.18,0.92,0.06,0.72
+63,Fuego Libre #63,Kairo,Rock,0.95,0.4,0.06,0.45,0.28,0.7
+64,Sombra Dorado #64,Boreal,Acustica,0.23,0.32,0.71,0.49,0.35,0.3
+65,Ciudad Suave #65,Luna Nova,Lo-Fi Chill,0.33,0.73,0.67,0.21,0.79,0.29
+66,Ciudad Suave #66,Eco Urbano,Electronica,0.98,0.82,0.05,0.65,0.67,0.98
+67,Ritmo Suave #67,Kairo,Urbano/Pop,0.89,0.77,0.06,0.71,0.07,0.79
+68,Sombra Perdido #68,Los Andes,Rock,0.89,0.6,0.06,0.61,0.22,0.81
+69,Fuego Azul #69,Luna Nova,Acustica,0.25,0.43,0.8,0.48,0.15,0.45
+70,Verano Suave #70,Boreal,Lo-Fi Chill,0.39,0.64,0.89,0.48,0.85,0.47
+71,Ciudad Dorado #71,Eco Urbano,Electronica,0.95,0.83,0.08,0.67,0.73,0.81
+72,Luz Suave #72,Solaris,Urbano/Pop,0.87,0.81,0.17,0.81,0.04,0.56
+73,Pulso Electrico #73,Marea,Rock,0.8,0.59,0.07,0.7,0.38,0.68
+74,Noche Intenso #74,Nora Vibe,Acustica,0.18,0.52,0.84,0.59,0.26,0.39
+75,Verano Lejano #75,Luna Nova,Lo-Fi Chill,0.13,0.52,0.84,0.32,0.89,0.39
+76,Viento Nocturno #76,Boreal,Electronica,0.99,0.84,0.06,0.68,0.54,0.81
+77,Ritmo Perdido #77,Aura,Urbano/Pop,0.68,0.87,0.24,0.66,0.03,0.67
+78,Ritmo Azul #78,Vortex,Rock,0.89,0.64,0.17,0.43,0.24,0.69
+79,Ritmo Intenso #79,Kairo,Acustica,0.23,0.59,0.85,0.56,0.09,0.46
+80,Verano Suave #80,Luna Nova,Lo-Fi Chill,0.27,0.59,0.75,0.27,0.76,0.53
+81,Verano Suave #81,Los Andes,Electronica,0.88,0.72,0.1,0.52,0.47,0.89
+82,Horizonte Suave #82,Nora Vibe,Urbano/Pop,0.68,0.93,0.2,0.88,0.03,0.68
+83,Verano Lejano #83,Solaris,Rock,0.95,0.65,0.07,0.58,0.34,0.82
+84,Luz Perdido #84,Solaris,Acustica,0.35,0.35,0.75,0.28,0.05,0.34
+85,Orbita Lejano #85,Solaris,Lo-Fi Chill,0.11,0.54,0.7,0.54,0.77,0.32
+86,Horizonte Azul #86,Nora Vibe,Electronica,0.88,0.84,0.1,0.86,0.77,0.77
+87,Eco Dorado #87,Eco Urbano,Urbano/Pop,0.84,0.88,0.12,0.64,0.07,0.72
+88,Horizonte Intenso #88,Vortex,Rock,0.86,0.37,0.02,0.49,0.23,0.68
+89,Fuego Perdido #89,Eco Urbano,Acustica,0.33,0.31,0.91,0.62,0.22,0.43
+90,Eco Lejano #90,Vortex,Lo-Fi Chill,0.3,0.72,0.66,0.43,0.9,0.4
+91,Fuego Lejano #91,Aura,Electronica,0.88,0.78,0.02,0.56,0.59,0.87
+92,Ciudad Libre #92,Vortex,Urbano/Pop,0.66,0.77,0.11,0.64,0.08,0.77
+93,Noche Intenso #93,Marea,Rock,0.85,0.41,0.08,0.64,0.35,0.83
+94,Luz Dorado #94,Vortex,Acustica,0.19,0.39,0.95,0.47,0.06,0.39
+95,Luz Electrico #95,Solaris,Lo-Fi Chill,0.27,0.62,0.63,0.6,0.97,0.39
+96,Fuego Electrico #96,Marea,Electronica,0.98,0.77,0.11,0.67,0.62,0.86
+97,Verano Intenso #97,Kairo,Urbano/Pop,0.75,0.96,0.18,0.91,0.09,0.62
+98,Sombra Nocturno #98,Vortex,Rock,0.81,0.35,0.15,0.68,0.33,0.8
+99,Eco Lejano #99,Vortex,Acustica,0.3,0.4,0.91,0.42,0.33,0.46
+100,Ritmo Perdido #100,Eco Urbano,Lo-Fi Chill,0.21,0.71,0.74,0.33,0.86,0.52
+101,Sombra Libre #101,Kairo,Electronica,0.89,0.71,0.08,0.74,0.79,0.96
+102,Verano Suave #102,Vortex,Urbano/Pop,0.88,0.75,0.09,0.9,0.1,0.57
+103,Horizonte Nocturno #103,Eco Urbano,Rock,0.91,0.54,0.17,0.68,0.44,0.71
+104,Pulso Lejano #104,Vortex,Acustica,0.16,0.32,0.88,0.66,0.35,0.42
+105,Sombra Suave #105,Los Andes,Lo-Fi Chill,0.23,0.66,0.92,0.22,0.94,0.34
+106,Pulso Libre #106,Kairo,Electronica,0.85,0.8,0.11,0.57,0.48,0.9
+107,Sombra Azul #107,Nora Vibe,Urbano/Pop,0.77,0.88,0.11,0.82,0.05,0.72
+108,Verano Dorado #108,Vortex,Rock,0.79,0.48,0.08,0.56,0.36,0.73
+109,Horizonte Lejano #109,Solaris,Acustica,0.21,0.42,0.84,0.36,0.22,0.37
+110,Ritmo Dorado #110,Luna Nova,Lo-Fi Chill,0.39,0.65,0.7,0.43,0.91,0.47
+111,Noche Azul #111,Marea,Electronica,0.96,0.93,0.12,0.59,0.76,0.8
+112,Luz Azul #112,Solaris,Urbano/Pop,0.82,0.92,0.21,0.89,0.07,0.78
+113,Ciudad Eterno #113,Solaris,Rock,0.93,0.36,0.08,0.36,0.46,0.7
+114,Sombra Electrico #114,Nora Vibe,Acustica,0.19,0.46,0.97,0.49,0.32,0.45
+115,Horizonte Lejano #115,Solaris,Lo-Fi Chill,0.32,0.55,0.64,0.59,0.78,0.54
+116,Ciudad Libre #116,Vortex,Electronica,0.87,0.9,0.01,0.71,0.6,0.91
+117,Ciudad Dorado #117,Eco Urbano,Urbano/Pop,0.75,0.9,0.14,0.84,0.05,0.7
+118,Viento Nocturno #118,Eco Urbano,Rock,0.8,0.37,0.17,0.71,0.22,0.72
+119,Eco Eterno #119,Luna Nova,Acustica,0.24,0.45,0.73,0.65,0.09,0.34
+120,Ciudad Intenso #120,Boreal,Lo-Fi Chill,0.28,0.67,0.91,0.46,0.95,0.43
+121,Horizonte Eterno #121,Aura,Electronica,0.84,0.81,0.04,0.65,0.84,0.84
+122,Ciudad Nocturno #122,Luna Nova,Urbano/Pop,0.75,0.79,0.08,0.9,0.05,0.72
+123,Ciudad Azul #123,Luna Nova,Rock,0.76,0.45,0.2,0.65,0.18,0.85
+124,Viento Perdido #124,Eco Urbano,Acustica,0.21,0.56,0.79,0.32,0.32,0.2
+125,Eco Electrico #125,Vortex,Lo-Fi Chill,0.18,0.5,0.83,0.21,0.75,0.49
+126,Luz Azul #126,Aura,Electronica,0.8,0.77,0.03,0.67,0.45,0.77
+127,Verano Nocturno #127,Vortex,Urbano/Pop,0.8,0.85,0.11,0.82,0.08,0.78
+128,Ciudad Intenso #128,Solaris,Rock,0.86,0.64,0.02,0.52,0.26,0.81
+129,Verano Lejano #129,Los Andes,Acustica,0.42,0.4,0.74,0.31,0.24,0.38
+130,Ritmo Nocturno #130,Boreal,Lo-Fi Chill,0.4,0.61,0.76,0.44,0.77,0.46
+131,Ciudad Intenso #131,Nora Vibe,Electronica,0.88,0.92,0.07,0.83,0.58,0.93
+132,Pulso Libre #132,Aura,Urbano/Pop,0.82,0.84,0.09,0.92,0.02,0.76
+133,Fuego Libre #133,Los Andes,Rock,0.92,0.46,0.03,0.33,0.48,0.77
+134,Ciudad Suave #134,Boreal,Acustica,0.26,0.5,0.91,0.64,0.27,0.49
+135,Orbita Dorado #135,Aura,Lo-Fi Chill,0.13,0.6,0.65,0.39,0.95,0.36
+136,Viento Nocturno #136,Los Andes,Electronica,0.94,0.84,0.12,0.84,0.84,0.95
+137,Orbita Intenso #137,Luna Nova,Urbano/Pop,0.8,0.9,0.22,0.61,0.03,0.74
+138,Pulso Nocturno #138,Luna Nova,Rock,0.79,0.39,0.13,0.33,0.4,0.89
+139,Fuego Intenso #139,Nora Vibe,Acustica,0.26,0.44,0.74,0.39,0.15,0.48
+140,Orbita Suave #140,Luna Nova,Lo-Fi Chill,0.15,0.68,0.62,0.23,0.86,0.38
+141,Orbita Lejano #141,Boreal,Electronica,0.85,0.89,0.03,0.67,0.53,0.91
+142,Verano Intenso #142,Solaris,Urbano/Pop,0.66,0.84,0.2,0.6,0.04,0.6
+143,Eco Dorado #143,Solaris,Rock,0.83,0.35,0.15,0.38,0.25,0.81
+144,Viento Intenso #144,Aura,Acustica,0.17,0.56,0.71,0.26,0.33,0.46
+145,Orbita Libre #145,Eco Urbano,Lo-Fi Chill,0.22,0.64,0.7,0.36,0.98,0.3
+146,Orbita Lejano #146,Aura,Electronica,0.82,0.91,0.04,0.74,0.64,0.84
+147,Horizonte Nocturno #147,Nora Vibe,Urbano/Pop,0.73,0.79,0.18,0.64,0.06,0.78
+148,Pulso Nocturno #148,Kairo,Rock,0.8,0.39,0.05,0.57,0.4,0.8
+149,Eco Lejano #149,Marea,Acustica,0.38,0.53,0.83,0.67,0.22,0.39
+150,Orbita Nocturno #150,Aura,Lo-Fi Chill,0.15,0.47,0.75,0.32,0.82,0.27
+151,Viento Suave #151,Solaris,Electronica,0.89,0.71,0.06,0.61,0.69,0.98
+152,Fuego Azul #152,Eco Urbano,Urbano/Pop,0.78,0.86,0.19,0.88,0.09,0.66
+153,Orbita Perdido #153,Aura,Rock,0.89,0.5,0.19,0.5,0.42,0.85
+154,Ritmo Suave #154,Vortex,Acustica,0.34,0.31,0.9,0.7,0.21,0.38
+155,Pulso Nocturno #155,Solaris,Lo-Fi Chill,0.22,0.68,0.84,0.22,0.9,0.35
+156,Pulso Suave #156,Vortex,Electronica,0.93,0.77,0.11,0.76,0.81,0.96
+157,Pulso Suave #157,Eco Urbano,Urbano/Pop,0.82,0.96,0.13,0.83,0.07,0.58
+158,Ritmo Suave #158,Solaris,Rock,0.88,0.54,0.07,0.36,0.38,0.88
+159,Ciudad Intenso #159,Los Andes,Acustica,0.34,0.43,0.8,0.41,0.1,0.26
+160,Verano Perdido #160,Nora Vibe,Lo-Fi Chill,0.4,0.5,0.7,0.52,0.87,0.41
+161,Ritmo Intenso #161,Luna Nova,Electronica,0.93,0.92,0.1,0.74,0.47,0.79
+162,Ritmo Azul #162,Kairo,Urbano/Pop,0.83,0.76,0.14,0.85,0.1,0.7
+163,Ritmo Lejano #163,Nora Vibe,Rock,0.87,0.44,0.16,0.51,0.43,0.71
+164,Orbita Lejano #164,Marea,Acustica,0.38,0.53,0.84,0.44,0.1,0.26
+165,Orbita Electrico #165,Solaris,Lo-Fi Chill,0.12,0.59,0.73,0.57,0.92,0.4
+166,Fuego Dorado #166,Los Andes,Electronica,0.94,0.77,0.14,0.56,0.6,0.98
+167,Luz Lejano #167,Aura,Urbano/Pop,0.88,0.85,0.15,0.73,0.04,0.57
+168,Luz Eterno #168,Aura,Rock,0.96,0.6,0.13,0.66,0.16,0.69
+169,Verano Electrico #169,Marea,Acustica,0.28,0.3,0.72,0.37,0.3,0.36
+170,Ritmo Azul #170,Vortex,Lo-Fi Chill,0.23,0.68,0.68,0.25,0.81,0.44
+171,Orbita Lejano #171,Los Andes,Electronica,0.82,0.93,0.09,0.51,0.63,0.81
+172,Eco Dorado #172,Boreal,Urbano/Pop,0.65,0.83,0.19,0.67,0.07,0.68
+173,Pulso Suave #173,Vortex,Rock,0.88,0.59,0.11,0.31,0.45,0.61
+174,Sombra Nocturno #174,Solaris,Acustica,0.37,0.41,0.72,0.36,0.25,0.23
+175,Orbita Nocturno #175,Kairo,Lo-Fi Chill,0.11,0.61,0.88,0.27,0.94,0.39
+176,Ritmo Lejano #176,Kairo,Electronica,0.95,0.72,0.12,0.68,0.53,0.76
+177,Luz Eterno #177,Aura,Urbano/Pop,0.88,0.87,0.3,0.79,0.03,0.74
+178,Luz Dorado #178,Aura,Rock,0.95,0.36,0.13,0.42,0.42,0.73
+179,Sombra Lejano #179,Boreal,Acustica,0.25,0.36,0.89,0.42,0.29,0.28
+180,Fuego Libre #180,Los Andes,Lo-Fi Chill,0.23,0.75,0.66,0.32,0.77,0.35
+181,Horizonte Dorado #181,Marea,Electronica,0.91,0.81,0.11,0.64,0.42,0.96
+182,Pulso Azul #182,Boreal,Urbano/Pop,0.72,0.98,0.29,0.63,0.07,0.64
+183,Ritmo Electrico #183,Luna Nova,Rock,0.78,0.53,0.16,0.32,0.13,0.83
+184,Pulso Nocturno #184,Boreal,Acustica,0.43,0.31,0.74,0.45,0.16,0.33
+185,Fuego Azul #185,Kairo,Lo-Fi Chill,0.26,0.57,0.83,0.3,0.78,0.47
+186,Verano Intenso #186,Boreal,Electronica,0.97,0.73,0.12,0.78,0.5,0.9
+187,Ritmo Lejano #187,Nora Vibe,Urbano/Pop,0.68,0.95,0.16,0.91,0.05,0.57
+188,Ciudad Nocturno #188,Aura,Rock,0.91,0.51,0.07,0.43,0.16,0.81
+189,Ritmo Electrico #189,Aura,Acustica,0.3,0.34,0.76,0.31,0.29,0.21
+190,Viento Azul #190,Aura,Lo-Fi Chill,0.24,0.74,0.65,0.55,0.77,0.37
+191,Ritmo Lejano #191,Vortex,Electronica,0.88,0.8,0.09,0.55,0.54,0.77
+192,Verano Intenso #192,Aura,Urbano/Pop,0.68,0.94,0.19,0.81,0.08,0.58
+193,Viento Eterno #193,Los Andes,Rock,0.87,0.44,0.04,0.72,0.19,0.88
+194,Viento Dorado #194,Los Andes,Acustica,0.23,0.49,0.85,0.31,0.14,0.36
+195,Viento Electrico #195,Eco Urbano,Lo-Fi Chill,0.38,0.5,0.83,0.49,0.9,0.5
+196,Orbita Eterno #196,Luna Nova,Electronica,0.82,0.94,0.12,0.61,0.49,0.89
+197,Orbita Eterno #197,Marea,Urbano/Pop,0.87,0.88,0.21,0.71,0.03,0.75
+198,Sombra Dorado #198,Marea,Rock,0.77,0.37,0.09,0.52,0.18,0.78
+199,Pulso Nocturno #199,Aura,Acustica,0.44,0.34,0.8,0.5,0.15,0.34
+200,Horizonte Lejano #200,Nora Vibe,Lo-Fi Chill,0.14,0.47,0.93,0.55,0.85,0.54
+201,Eco Nocturno #201,Eco Urbano,Electronica,0.94,0.75,0.03,0.9,0.61,0.96
+202,Verano Eterno #202,Los Andes,Urbano/Pop,0.89,0.87,0.29,0.68,0.04,0.56
+203,Verano Azul #203,Marea,Rock,0.82,0.35,0.03,0.36,0.21,0.71
+204,Sombra Nocturno #204,Luna Nova,Acustica,0.27,0.47,0.75,0.5,0.07,0.35
+205,Viento Dorado #205,Eco Urbano,Lo-Fi Chill,0.3,0.49,0.94,0.36,0.94,0.35
+206,Pulso Electrico #206,Nora Vibe,Electronica,0.91,0.8,0.02,0.52,0.72,0.94
+207,Viento Lejano #207,Kairo,Urbano/Pop,0.8,0.87,0.13,0.81,0.02,0.8
+208,Ritmo Dorado #208,Eco Urbano,Rock,0.83,0.6,0.11,0.62,0.22,0.84
+209,Pulso Nocturno #209,Los Andes,Acustica,0.44,0.48,0.92,0.58,0.26,0.21
+210,Verano Dorado #210,Eco Urbano,Lo-Fi Chill,0.27,0.67,0.8,0.27,0.9,0.44
+211,Sombra Electrico #211,Nora Vibe,Electronica,0.81,0.94,0.03,0.51,0.54,0.79
+212,Ritmo Perdido #212,Boreal,Urbano/Pop,0.78,0.89,0.17,0.9,0.08,0.73
+213,Viento Perdido #213,Vortex,Rock,0.82,0.55,0.11,0.44,0.17,0.87
+214,Pulso Intenso #214,Aura,Acustica,0.35,0.56,0.89,0.61,0.13,0.35
+215,Luz Dorado #215,Vortex,Lo-Fi Chill,0.19,0.73,0.94,0.51,0.92,0.46
+216,Verano Nocturno #216,Marea,Electronica,0.87,0.93,0.12,0.61,0.45,0.91
+217,Sombra Libre #217,Aura,Urbano/Pop,0.89,0.94,0.12,0.7,0.07,0.64
+218,Verano Dorado #218,Marea,Rock,0.8,0.6,0.06,0.55,0.21,0.63
+219,Ritmo Azul #219,Nora Vibe,Acustica,0.22,0.5,0.85,0.54,0.07,0.32
+220,Ritmo Lejano #220,Los Andes,Lo-Fi Chill,0.3,0.49,0.94,0.59,0.79,0.45
+221,Verano Lejano #221,Nora Vibe,Electronica,0.94,0.77,0.05,0.52,0.75,0.91
+222,Luz Intenso #222,Luna Nova,Urbano/Pop,0.88,0.79,0.27,0.66,0.09,0.8
+223,Sombra Lejano #223,Kairo,Rock,0.97,0.64,0.19,0.69,0.1,0.77
+224,Fuego Nocturno #224,Solaris,Acustica,0.29,0.49,0.85,0.65,0.09,0.35
+225,Horizonte Perdido #225,Los Andes,Lo-Fi Chill,0.2,0.67,0.83,0.49,0.75,0.35
+226,Horizonte Azul #226,Nora Vibe,Electronica,0.83,0.91,0.14,0.83,0.63,0.77
+227,Ciudad Suave #227,Kairo,Urbano/Pop,0.9,0.86,0.28,0.6,0.04,0.66
+228,Horizonte Nocturno #228,Solaris,Rock,0.88,0.52,0.06,0.46,0.19,0.8
+229,Verano Dorado #229,Kairo,Acustica,0.27,0.45,0.95,0.57,0.14,0.24
+230,Horizonte Nocturno #230,Eco Urbano,Lo-Fi Chill,0.17,0.74,0.77,0.38,0.99,0.36
+231,Ritmo Intenso #231,Marea,Electronica,0.94,0.9,0.13,0.8,0.71,0.89
+232,Fuego Intenso #232,Marea,Urbano/Pop,0.78,0.83,0.28,0.64,0.08,0.78
+233,Luz Azul #233,Vortex,Rock,0.78,0.45,0.11,0.35,0.18,0.77
+234,Fuego Intenso #234,Marea,Acustica,0.39,0.44,0.84,0.46,0.07,0.34
+235,Horizonte Eterno #235,Boreal,Lo-Fi Chill,0.18,0.45,0.68,0.23,0.85,0.46
+236,Viento Eterno #236,Los Andes,Electronica,0.99,0.82,0.05,0.57,0.46,0.9
+237,Ritmo Libre #237,Aura,Urbano/Pop,0.9,0.84,0.27,0.92,0.04,0.72
+238,Ciudad Intenso #238,Kairo,Rock,0.9,0.45,0.04,0.54,0.31,0.82
+239,Luz Eterno #239,Luna Nova,Acustica,0.44,0.44,0.9,0.44,0.16,0.27
+240,Verano Nocturno #240,Kairo,Lo-Fi Chill,0.18,0.73,0.85,0.25,0.94,0.38
+241,Noche Perdido #241,Nora Vibe,Electronica,0.81,0.85,0.07,0.77,0.79,0.81
+242,Noche Libre #242,Marea,Urbano/Pop,0.71,0.8,0.27,0.62,0.06,0.62
+243,Ritmo Azul #243,Aura,Rock,0.88,0.58,0.17,0.41,0.45,0.9
+244,Viento Perdido #244,Boreal,Acustica,0.24,0.32,0.97,0.65,0.32,0.39
+245,Sombra Intenso #245,Marea,Lo-Fi Chill,0.11,0.55,0.83,0.35,0.88,0.46
+246,Sombra Electrico #246,Solaris,Electronica,0.87,0.89,0.08,0.84,0.54,0.92
+247,Verano Eterno #247,Vortex,Urbano/Pop,0.75,0.85,0.18,0.74,0.03,0.63
+248,Fuego Lejano #248,Aura,Rock,0.77,0.57,0.05,0.42,0.37,0.78
+249,Fuego Perdido #249,Eco Urbano,Acustica,0.37,0.47,0.83,0.64,0.15,0.49
+250,Noche Perdido #250,Nora Vibe,Lo-Fi Chill,0.39,0.49,0.95,0.39,0.81,0.43
+251,Luz Libre #251,Nora Vibe,Electronica,0.9,0.89,0.06,0.71,0.56,0.81
+252,Viento Lejano #252,Marea,Urbano/Pop,0.67,0.98,0.17,0.89,0.09,0.64
+253,Sombra Eterno #253,Eco Urbano,Rock,0.95,0.57,0.01,0.55,0.33,0.82
+254,Horizonte Electrico #254,Nora Vibe,Acustica,0.25,0.41,0.93,0.47,0.25,0.41
+255,Horizonte Lejano #255,Marea,Lo-Fi Chill,0.24,0.67,0.72,0.26,0.88,0.31
+256,Viento Eterno #256,Vortex,Electronica,0.81,0.91,0.14,0.77,0.74,0.85
+257,Ciudad Perdido #257,Los Andes,Urbano/Pop,0.83,0.75,0.18,0.73,0.07,0.72
+258,Orbita Lejano #258,Marea,Rock,0.75,0.51,0.09,0.31,0.39,0.76
+259,Horizonte Eterno #259,Vortex,Acustica,0.39,0.5,0.93,0.66,0.08,0.23
+260,Eco Perdido #260,Nora Vibe,Lo-Fi Chill,0.29,0.53,0.72,0.52,0.77,0.54
+261,Verano Azul #261,Nora Vibe,Electronica,0.99,0.76,0.11,0.84,0.69,0.96
+262,Noche Suave #262,Boreal,Urbano/Pop,0.74,0.88,0.06,0.6,0.03,0.67
+263,Sombra Nocturno #263,Eco Urbano,Rock,0.97,0.64,0.18,0.71,0.19,0.87
+264,Ritmo Azul #264,Marea,Acustica,0.23,0.58,0.89,0.38,0.21,0.4
+265,Eco Nocturno #265,Luna Nova,Lo-Fi Chill,0.39,0.63,0.86,0.49,0.85,0.27
+266,Eco Azul #266,Nora Vibe,Electronica,0.91,0.91,0.1,0.72,0.57,0.93
+267,Ritmo Suave #267,Vortex,Urbano/Pop,0.84,0.83,0.07,0.68,0.02,0.7
+268,Orbita Azul #268,Boreal,Rock,0.97,0.45,0.13,0.65,0.28,0.67
+269,Viento Libre #269,Boreal,Acustica,0.21,0.48,0.81,0.6,0.14,0.27
+270,Fuego Suave #270,Solaris,Lo-Fi Chill,0.15,0.66,0.82,0.5,0.83,0.28
+271,Noche Dorado #271,Marea,Electronica,0.87,0.77,0.03,0.57,0.6,0.88
+272,Sombra Suave #272,Luna Nova,Urbano/Pop,0.67,0.88,0.2,0.87,0.09,0.55
+273,Sombra Libre #273,Los Andes,Rock,0.92,0.52,0.2,0.41,0.31,0.81
+274,Eco Electrico #274,Solaris,Acustica,0.24,0.45,0.72,0.45,0.18,0.35
+275,Fuego Nocturno #275,Solaris,Lo-Fi Chill,0.38,0.67,0.77,0.45,0.86,0.29
+276,Noche Libre #276,Aura,Electronica,0.96,0.79,0.13,0.68,0.59,0.95
+277,Ciudad Azul #277,Kairo,Urbano/Pop,0.73,0.89,0.22,0.77,0.03,0.65
+278,Pulso Dorado #278,Marea,Rock,0.97,0.58,0.07,0.43,0.41,0.71
+279,Orbita Perdido #279,Eco Urbano,Acustica,0.45,0.35,0.91,0.26,0.27,0.48
+280,Luz Lejano #280,Solaris,Lo-Fi Chill,0.35,0.47,0.9,0.52,0.91,0.29
+281,Horizonte Perdido #281,Solaris,Electronica,0.93,0.88,0.12,0.53,0.85,0.87
+282,Sombra Intenso #282,Vortex,Urbano/Pop,0.88,0.95,0.15,0.61,0.1,0.73
+283,Viento Azul #283,Los Andes,Rock,0.78,0.42,0.14,0.37,0.35,0.77
+284,Ciudad Libre #284,Aura,Acustica,0.44,0.43,0.7,0.37,0.2,0.36
+285,Orbita Azul #285,Nora Vibe,Lo-Fi Chill,0.23,0.57,0.87,0.44,0.87,0.35
+286,Noche Lejano #286,Los Andes,Electronica,0.86,0.93,0.02,0.83,0.73,0.83
+287,Pulso Lejano #287,Nora Vibe,Urbano/Pop,0.78,0.83,0.07,0.85,0.05,0.57
+288,Noche Suave #288,Luna Nova,Rock,0.95,0.54,0.14,0.37,0.49,0.67
+289,Eco Intenso #289,Kairo,Acustica,0.25,0.43,0.83,0.61,0.24,0.26
+290,Ciudad Libre #290,Boreal,Lo-Fi Chill,0.11,0.63,0.67,0.44,0.84,0.46
+291,Luz Dorado #291,Los Andes,Electronica,0.91,0.9,0.09,0.65,0.49,0.78
+292,Ciudad Lejano #292,Vortex,Urbano/Pop,0.89,0.82,0.15,0.74,0.02,0.64
+293,Verano Azul #293,Kairo,Rock,0.94,0.56,0.07,0.58,0.13,0.64
+294,Fuego Perdido #294,Solaris,Acustica,0.19,0.41,0.74,0.42,0.23,0.37
+295,Sombra Electrico #295,Marea,Lo-Fi Chill,0.29,0.66,0.83,0.6,0.88,0.4
+296,Eco Electrico #296,Aura,Electronica,0.96,0.85,0.13,0.88,0.62,0.8
+297,Sombra Intenso #297,Vortex,Urbano/Pop,0.81,0.84,0.17,0.85,0.05,0.59
+298,Orbita Eterno #298,Nora Vibe,Rock,0.82,0.43,0.11,0.38,0.28,0.82
+299,Verano Intenso #299,Vortex,Acustica,0.18,0.33,0.92,0.62,0.16,0.45
+300,Noche Lejano #300,Vortex,Lo-Fi Chill,0.17,0.58,0.86,0.46,0.81,0.51
+301,Noche Lejano #301,Solaris,Electronica,0.87,0.9,0.07,0.9,0.75,0.81
+302,Ritmo Azul #302,Aura,Urbano/Pop,0.87,0.89,0.16,0.82,0.08,0.75
+303,Noche Azul #303,Aura,Rock,0.87,0.53,0.04,0.74,0.22,0.77
+304,Viento Suave #304,Kairo,Acustica,0.44,0.54,0.96,0.7,0.31,0.24
+305,Eco Perdido #305,Kairo,Lo-Fi Chill,0.31,0.7,0.87,0.47,0.87,0.42
+306,Horizonte Libre #306,Boreal,Electronica,0.89,0.86,0.13,0.54,0.63,0.82
+307,Pulso Lejano #307,Marea,Urbano/Pop,0.73,0.75,0.24,0.86,0.08,0.66
+308,Ciudad Nocturno #308,Los Andes,Rock,0.93,0.47,0.19,0.67,0.3,0.7
+309,Horizonte Nocturno #309,Vortex,Acustica,0.32,0.47,0.84,0.4,0.25,0.21
+310,Fuego Lejano #310,Luna Nova,Lo-Fi Chill,0.14,0.71,0.75,0.2,0.98,0.31
+311,Ritmo Electrico #311,Solaris,Electronica,0.83,0.93,0.05,0.76,0.51,0.84
+312,Ciudad Electrico #312,Luna Nova,Urbano/Pop,0.75,0.82,0.22,0.68,0.07,0.73
+313,Noche Perdido #313,Marea,Rock,0.77,0.53,0.11,0.5,0.1,0.7
+314,Fuego Libre #314,Kairo,Acustica,0.29,0.37,0.73,0.61,0.08,0.31
+315,Horizonte Electrico #315,Boreal,Lo-Fi Chill,0.33,0.68,0.65,0.6,0.78,0.41
+316,Noche Azul #316,Kairo,Electronica,0.88,0.88,0.1,0.56,0.59,0.91
+317,Luz Suave #317,Los Andes,Urbano/Pop,0.69,0.78,0.23,0.72,0.05,0.75
+318,Luz Dorado #318,Los Andes,Rock,0.81,0.53,0.15,0.43,0.48,0.61
+319,Ciudad Dorado #319,Nora Vibe,Acustica,0.31,0.45,0.91,0.38,0.07,0.47
+320,Luz Lejano #320,Boreal,Lo-Fi Chill,0.13,0.6,0.81,0.41,0.98,0.55
+321,Pulso Electrico #321,Boreal,Electronica,0.96,0.84,0.06,0.77,0.74,0.98
+322,Fuego Eterno #322,Eco Urbano,Urbano/Pop,0.67,0.81,0.06,0.62,0.08,0.68
+323,Ciudad Intenso #323,Boreal,Rock,0.85,0.47,0.13,0.54,0.16,0.63
+324,Fuego Intenso #324,Nora Vibe,Acustica,0.44,0.35,0.79,0.51,0.28,0.39
+325,Ciudad Suave #325,Solaris,Lo-Fi Chill,0.31,0.67,0.9,0.22,0.77,0.38
+326,Verano Azul #326,Eco Urbano,Electronica,0.81,0.87,0.1,0.57,0.41,0.78
+327,Noche Electrico #327,Marea,Urbano/Pop,0.89,0.87,0.25,0.85,0.03,0.58
+328,Horizonte Suave #328,Luna Nova,Rock,0.83,0.48,0.11,0.42,0.49,0.79
+329,Verano Lejano #329,Vortex,Acustica,0.26,0.45,0.86,0.42,0.13,0.23
+330,Orbita Suave #330,Nora Vibe,Lo-Fi Chill,0.32,0.45,0.9,0.2,0.76,0.36
+331,Eco Electrico #331,Luna Nova,Electronica,0.91,0.93,0.11,0.67,0.54,0.85
+332,Ritmo Nocturno #332,Solaris,Urbano/Pop,0.86,0.88,0.08,0.84,0.01,0.61
+333,Viento Eterno #333,Boreal,Rock,0.77,0.49,0.06,0.68,0.23,0.77
+334,Noche Nocturno #334,Nora Vibe,Acustica,0.24,0.54,0.91,0.36,0.16,0.49
+335,Luz Intenso #335,Nora Vibe,Lo-Fi Chill,0.15,0.73,0.61,0.42,0.9,0.46
+336,Noche Nocturno #336,Luna Nova,Electronica,0.94,0.79,0.11,0.62,0.49,0.99
+337,Sombra Lejano #337,Luna Nova,Urbano/Pop,0.89,0.78,0.12,0.62,0.03,0.76
+338,Sombra Nocturno #338,Marea,Rock,0.97,0.38,0.03,0.36,0.43,0.62
+339,Orbita Eterno #339,Boreal,Acustica,0.35,0.34,0.78,0.63,0.33,0.32
+340,Ritmo Nocturno #340,Aura,Lo-Fi Chill,0.24,0.52,0.93,0.25,0.93,0.28
+341,Fuego Electrico #341,Marea,Electronica,0.89,0.8,0.09,0.89,0.49,0.82
+342,Horizonte Suave #342,Los Andes,Urbano/Pop,0.69,0.91,0.26,0.84,0.01,0.76
+343,Pulso Electrico #343,Los Andes,Rock,0.91,0.64,0.09,0.32,0.22,0.85
+344,Eco Eterno #344,Boreal,Acustica,0.41,0.47,0.85,0.29,0.08,0.44
+345,Fuego Eterno #345,Luna Nova,Lo-Fi Chill,0.35,0.74,0.65,0.53,0.84,0.44
+346,Ciudad Suave #346,Eco Urbano,Electronica,0.91,0.93,0.02,0.9,0.49,0.91
+347,Eco Suave #347,Aura,Urbano/Pop,0.68,0.97,0.06,0.92,0.05,0.73
+348,Verano Eterno #348,Boreal,Rock,0.91,0.4,0.05,0.38,0.21,0.87
+349,Noche Azul #349,Eco Urbano,Acustica,0.34,0.49,0.84,0.65,0.19,0.23
+350,Sombra Electrico #350,Boreal,Lo-Fi Chill,0.16,0.72,0.78,0.45,0.94,0.49
+351,Sombra Nocturno #351,Marea,Electronica,0.9,0.82,0.14,0.7,0.57,0.79
+352,Pulso Azul #352,Nora Vibe,Urbano/Pop,0.66,0.94,0.12,0.88,0.05,0.64
+353,Orbita Perdido #353,Kairo,Rock,0.77,0.55,0.06,0.67,0.47,0.62
+354,Luz Azul #354,Boreal,Acustica,0.26,0.55,0.94,0.33,0.23,0.44
+355,Ritmo Nocturno #355,Eco Urbano,Lo-Fi Chill,0.11,0.66,0.93,0.43,0.89,0.31
+356,Verano Intenso #356,Solaris,Electronica,0.83,0.71,0.02,0.74,0.41,0.86
+357,Pulso Azul #357,Nora Vibe,Urbano/Pop,0.85,0.83,0.09,0.88,0.09,0.56
+358,Eco Azul #358,Kairo,Rock,0.93,0.6,0.17,0.73,0.25,0.88
+359,Sombra Azul #359,Los Andes,Acustica,0.25,0.4,0.97,0.58,0.18,0.39
+360,Verano Nocturno #360,Kairo,Lo-Fi Chill,0.31,0.62,0.91,0.45,0.84,0.45
+361,Eco Libre #361,Solaris,Electronica,0.94,0.77,0.03,0.5,0.72,0.89
+362,Orbita Eterno #362,Kairo,Urbano/Pop,0.8,0.96,0.29,0.68,0.06,0.78
+363,Eco Nocturno #363,Los Andes,Rock,0.8,0.64,0.04,0.7,0.14,0.81
+364,Ciudad Nocturno #364,Marea,Acustica,0.15,0.36,0.89,0.41,0.29,0.42
+365,Noche Libre #365,Marea,Lo-Fi Chill,0.32,0.74,0.91,0.4,0.84,0.41
+366,Fuego Lejano #366,Eco Urbano,Electronica,0.92,0.87,0.03,0.53,0.78,0.82
+367,Pulso Dorado #367,Los Andes,Urbano/Pop,0.67,0.79,0.14,0.86,0.06,0.77
+368,Fuego Nocturno #368,Eco Urbano,Rock,0.98,0.62,0.14,0.49,0.36,0.78
+369,Sombra Electrico #369,Luna Nova,Acustica,0.18,0.36,0.75,0.56,0.27,0.42
+370,Horizonte Dorado #370,Solaris,Lo-Fi Chill,0.17,0.46,0.8,0.54,0.79,0.36
+371,Sombra Suave #371,Solaris,Electronica,0.96,0.86,0.08,0.54,0.49,0.9
+372,Fuego Lejano #372,Los Andes,Urbano/Pop,0.73,0.84,0.17,0.83,0.02,0.69
+373,Eco Nocturno #373,Boreal,Rock,0.83,0.48,0.06,0.51,0.19,0.68
+374,Noche Electrico #374,Los Andes,Acustica,0.18,0.4,0.85,0.69,0.23,0.37
+375,Sombra Intenso #375,Boreal,Lo-Fi Chill,0.39,0.66,0.93,0.43,0.81,0.34
+376,Sombra Eterno #376,Vortex,Electronica,0.91,0.83,0.09,0.89,0.47,0.98
+377,Verano Electrico #377,Kairo,Urbano/Pop,0.89,0.94,0.08,0.75,0.1,0.66
+378,Ciudad Electrico #378,Eco Urbano,Rock,0.81,0.62,0.18,0.33,0.26,0.72
+379,Pulso Dorado #379,Vortex,Acustica,0.29,0.56,0.92,0.53,0.21,0.33
+380,Sombra Electrico #380,Kairo,Lo-Fi Chill,0.27,0.62,0.94,0.24,0.78,0.48
+381,Horizonte Intenso #381,Aura,Electronica,0.97,0.77,0.1,0.73,0.61,0.79
+382,Sombra Electrico #382,Eco Urbano,Urbano/Pop,0.8,0.91,0.06,0.91,0.04,0.61
+383,Ritmo Lejano #383,Solaris,Rock,0.96,0.36,0.17,0.44,0.21,0.75
+384,Ritmo Suave #384,Nora Vibe,Acustica,0.19,0.59,0.82,0.62,0.13,0.33
+385,Ciudad Suave #385,Nora Vibe,Lo-Fi Chill,0.23,0.72,0.74,0.39,0.87,0.36
+386,Noche Intenso #386,Kairo,Electronica,0.81,0.88,0.07,0.81,0.64,0.89
+387,Eco Perdido #387,Nora Vibe,Urbano/Pop,0.86,0.81,0.16,0.92,0.07,0.62
+388,Verano Intenso #388,Boreal,Rock,0.9,0.39,0.02,0.47,0.34,0.65
+389,Verano Azul #389,Vortex,Acustica,0.25,0.35,0.95,0.59,0.26,0.29
+390,Sombra Eterno #390,Kairo,Lo-Fi Chill,0.36,0.68,0.68,0.29,0.8,0.31
+391,Ciudad Libre #391,Vortex,Electronica,0.8,0.9,0.12,0.5,0.81,0.91
+392,Orbita Eterno #392,Nora Vibe,Urbano/Pop,0.71,0.94,0.13,0.94,0.07,0.66
+393,Sombra Nocturno #393,Marea,Rock,0.81,0.49,0.14,0.67,0.26,0.63
+394,Viento Nocturno #394,Vortex,Acustica,0.34,0.48,0.78,0.3,0.07,0.5
+395,Ciudad Nocturno #395,Solaris,Lo-Fi Chill,0.18,0.66,0.91,0.32,0.79,0.48
+396,Noche Azul #396,Boreal,Electronica,0.93,0.87,0.11,0.76,0.85,0.81
+397,Sombra Libre #397,Boreal,Urbano/Pop,0.83,0.88,0.3,0.89,0.04,0.73
+398,Ciudad Intenso #398,Marea,Rock,0.96,0.55,0.11,0.68,0.44,0.86
+399,Eco Dorado #399,Los Andes,Acustica,0.29,0.52,0.9,0.5,0.32,0.48
+400,Pulso Suave #400,Nora Vibe,Lo-Fi Chill,0.21,0.67,0.71,0.52,0.83,0.33
+401,Horizonte Lejano #401,Los Andes,Electronica,0.89,0.92,0.09,0.88,0.43,0.96
+402,Viento Suave #402,Boreal,Urbano/Pop,0.78,0.85,0.27,0.65,0.1,0.64
+403,Orbita Lejano #403,Kairo,Rock,0.82,0.56,0.16,0.52,0.35,0.65
+404,Ciudad Eterno #404,Luna Nova,Acustica,0.29,0.36,0.92,0.51,0.1,0.44
+405,Fuego Electrico #405,Eco Urbano,Lo-Fi Chill,0.23,0.58,0.75,0.39,0.75,0.41
+406,Ritmo Nocturno #406,Luna Nova,Electronica,0.97,0.89,0.08,0.51,0.4,0.93
+407,Luz Nocturno #407,Solaris,Urbano/Pop,0.68,0.84,0.2,0.66,0.08,0.62
+408,Horizonte Lejano #408,Vortex,Rock,0.89,0.45,0.18,0.75,0.24,0.87
+409,Pulso Perdido #409,Kairo,Acustica,0.43,0.58,0.81,0.35,0.27,0.24
+410,Ritmo Eterno #410,Eco Urbano,Lo-Fi Chill,0.25,0.49,0.85,0.52,0.84,0.44
+411,Viento Azul #411,Luna Nova,Electronica,0.91,0.71,0.03,0.83,0.42,0.78
+412,Verano Libre #412,Los Andes,Urbano/Pop,0.79,0.86,0.09,0.84,0.07,0.63
+413,Ciudad Suave #413,Vortex,Rock,0.81,0.53,0.04,0.67,0.14,0.82
+414,Fuego Dorado #414,Los Andes,Acustica,0.39,0.45,0.87,0.6,0.3,0.49
+415,Pulso Libre #415,Solaris,Lo-Fi Chill,0.15,0.61,0.92,0.48,0.87,0.32
+416,Noche Suave #416,Los Andes,Electronica,0.96,0.87,0.03,0.54,0.63,0.92
+417,Fuego Dorado #417,Nora Vibe,Urbano/Pop,0.76,0.97,0.12,0.62,0.08,0.77
+418,Horizonte Nocturno #418,Aura,Rock,0.85,0.38,0.17,0.7,0.1,0.64
+419,Ciudad Electrico #419,Aura,Acustica,0.26,0.43,0.87,0.65,0.08,0.44
+420,Eco Suave #420,Boreal,Lo-Fi Chill,0.22,0.59,0.89,0.48,0.86,0.38
+421,Eco Suave #421,Kairo,Electronica,0.93,0.71,0.14,0.56,0.59,0.89
+422,Orbita Lejano #422,Kairo,Urbano/Pop,0.8,0.93,0.2,0.9,0.09,0.73
+423,Eco Lejano #423,Marea,Rock,0.78,0.47,0.02,0.42,0.23,0.81
+424,Ciudad Intenso #424,Eco Urbano,Acustica,0.37,0.37,0.97,0.64,0.21,0.41
+425,Orbita Suave #425,Boreal,Lo-Fi Chill,0.3,0.52,0.72,0.47,0.84,0.5
+426,Viento Azul #426,Luna Nova,Electronica,0.8,0.93,0.08,0.69,0.62,0.79
+427,Verano Nocturno #427,Nora Vibe,Urbano/Pop,0.73,0.81,0.18,0.79,0.04,0.75
+428,Fuego Lejano #428,Marea,Rock,0.93,0.48,0.17,0.5,0.15,0.75
+429,Ciudad Eterno #429,Los Andes,Acustica,0.27,0.31,0.85,0.62,0.29,0.49
+430,Ciudad Dorado #430,Vortex,Lo-Fi Chill,0.27,0.65,0.76,0.34,0.95,0.49
+431,Verano Nocturno #431,Vortex,Electronica,0.95,0.85,0.11,0.65,0.6,0.77
+432,Ciudad Perdido #432,Luna Nova,Urbano/Pop,0.74,0.94,0.29,0.7,0.06,0.73
+433,Noche Electrico #433,Marea,Rock,0.78,0.57,0.15,0.35,0.34,0.66
+434,Sombra Perdido #434,Marea,Acustica,0.4,0.36,0.79,0.59,0.06,0.39
+435,Ciudad Azul #435,Los Andes,Lo-Fi Chill,0.33,0.59,0.83,0.58,0.78,0.4
+436,Viento Eterno #436,Vortex,Electronica,0.98,0.91,0.08,0.7,0.81,0.79
+437,Orbita Electrico #437,Kairo,Urbano/Pop,0.68,0.9,0.2,0.71,0.09,0.65
+438,Orbita Perdido #438,Solaris,Rock,0.84,0.45,0.07,0.66,0.16,0.78
+439,Ritmo Intenso #439,Solaris,Acustica,0.4,0.46,0.79,0.58,0.22,0.27
+440,Luz Azul #440,Solaris,Lo-Fi Chill,0.31,0.73,0.65,0.48,0.98,0.3
+441,Viento Nocturno #441,Los Andes,Electronica,0.94,0.84,0.09,0.88,0.72,0.91
+442,Viento Dorado #442,Boreal,Urbano/Pop,0.85,0.87,0.06,0.65,0.07,0.6
+443,Eco Dorado #443,Solaris,Rock,0.78,0.37,0.16,0.39,0.32,0.71
+444,Verano Suave #444,Eco Urbano,Acustica,0.41,0.52,0.94,0.58,0.22,0.27
+445,Ritmo Dorado #445,Luna Nova,Lo-Fi Chill,0.38,0.57,0.93,0.59,0.83,0.42
+446,Noche Dorado #446,Nora Vibe,Electronica,0.92,0.9,0.13,0.83,0.81,0.92
+447,Ciudad Nocturno #447,Eco Urbano,Urbano/Pop,0.79,0.89,0.24,0.94,0.04,0.59
+448,Ciudad Suave #448,Kairo,Rock,0.97,0.57,0.03,0.32,0.21,0.68
+449,Eco Azul #449,Solaris,Acustica,0.15,0.44,0.96,0.27,0.33,0.38
+450,Ciudad Azul #450,Solaris,Lo-Fi Chill,0.25,0.62,0.73,0.51,0.83,0.32
+451,Eco Intenso #451,Los Andes,Electronica,0.95,0.74,0.09,0.66,0.56,0.96
+452,Ciudad Nocturno #452,Aura,Urbano/Pop,0.74,0.8,0.24,0.79,0.1,0.76
+453,Ciudad Eterno #453,Los Andes,Rock,0.9,0.48,0.18,0.58,0.35,0.89
+454,Ciudad Nocturno #454,Boreal,Acustica,0.42,0.58,0.81,0.49,0.13,0.47
+455,Pulso Intenso #455,Vortex,Lo-Fi Chill,0.23,0.46,0.91,0.28,0.87,0.53
+456,Eco Intenso #456,Vortex,Electronica,0.8,0.72,0.1,0.81,0.79,0.85
+457,Fuego Perdido #457,Vortex,Urbano/Pop,0.86,0.95,0.24,0.75,0.08,0.57
+458,Ciudad Electrico #458,Luna Nova,Rock,0.86,0.45,0.03,0.32,0.42,0.77
+459,Orbita Perdido #459,Solaris,Acustica,0.27,0.44,0.81,0.39,0.17,0.24
+460,Noche Azul #460,Los Andes,Lo-Fi Chill,0.33,0.63,0.85,0.23,0.97,0.28
+461,Ciudad Dorado #461,Eco Urbano,Electronica,0.82,0.89,0.07,0.66,0.7,0.86
+462,Viento Perdido #462,Kairo,Urbano/Pop,0.84,0.93,0.26,0.7,0.07,0.62
+463,Ritmo Nocturno #463,Luna Nova,Rock,0.88,0.52,0.03,0.3,0.34,0.76
+464,Fuego Dorado #464,Nora Vibe,Acustica,0.37,0.57,0.8,0.44,0.24,0.35
+465,Eco Electrico #465,Nora Vibe,Lo-Fi Chill,0.29,0.53,0.64,0.47,0.89,0.27
+466,Viento Lejano #466,Vortex,Electronica,0.81,0.87,0.05,0.58,0.66,0.98
+467,Pulso Electrico #467,Nora Vibe,Urbano/Pop,0.68,0.89,0.28,0.71,0.05,0.7
+468,Horizonte Azul #468,Kairo,Rock,0.88,0.46,0.07,0.49,0.1,0.67
+469,Luz Libre #469,Solaris,Acustica,0.4,0.34,0.91,0.65,0.19,0.31
+470,Horizonte Lejano #470,Vortex,Lo-Fi Chill,0.13,0.64,0.63,0.31,0.95,0.52
+471,Luz Dorado #471,Los Andes,Electronica,0.94,0.92,0.13,0.75,0.77,0.89
+472,Orbita Perdido #472,Luna Nova,Urbano/Pop,0.79,0.87,0.3,0.77,0.08,0.64
+473,Luz Azul #473,Solaris,Rock,0.78,0.5,0.03,0.46,0.1,0.67
+474,Orbita Electrico #474,Vortex,Acustica,0.19,0.35,0.86,0.5,0.31,0.24
+475,Ritmo Lejano #475,Aura,Lo-Fi Chill,0.11,0.68,0.68,0.31,0.81,0.45
+476,Viento Nocturno #476,Boreal,Electronica,0.89,0.81,0.02,0.89,0.55,0.92
+477,Viento Dorado #477,Solaris,Urbano/Pop,0.79,0.88,0.14,0.73,0.06,0.77
+478,Fuego Intenso #478,Solaris,Rock,0.84,0.62,0.11,0.46,0.45,0.75
+479,Verano Azul #479,Luna Nova,Acustica,0.3,0.34,0.75,0.28,0.24,0.26
+480,Eco Electrico #480,Aura,Lo-Fi Chill,0.28,0.7,0.83,0.37,0.83,0.28
+481,Ciudad Lejano #481,Marea,Electronica,0.84,0.74,0.13,0.51,0.42,0.89
+482,Eco Electrico #482,Vortex,Urbano/Pop,0.66,0.88,0.06,0.69,0.03,0.79
+483,Orbita Azul #483,Luna Nova,Rock,0.95,0.57,0.17,0.73,0.19,0.78
+484,Verano Lejano #484,Kairo,Acustica,0.22,0.42,0.74,0.51,0.28,0.39
+485,Viento Dorado #485,Kairo,Lo-Fi Chill,0.32,0.55,0.76,0.44,0.81,0.37
+486,Fuego Eterno #486,Nora Vibe,Electronica,0.9,0.93,0.11,0.83,0.67,0.79
+487,Orbita Azul #487,Luna Nova,Urbano/Pop,0.87,0.87,0.24,0.63,0.07,0.78
+488,Viento Eterno #488,Boreal,Rock,0.87,0.46,0.02,0.54,0.19,0.84
+489,Sombra Nocturno #489,Eco Urbano,Acustica,0.39,0.57,0.93,0.51,0.18,0.28
+490,Luz Suave #490,Solaris,Lo-Fi Chill,0.28,0.61,0.69,0.2,0.93,0.25
+491,Viento Suave #491,Vortex,Electronica,0.8,0.86,0.11,0.63,0.56,0.79
+492,Ciudad Azul #492,Solaris,Urbano/Pop,0.72,0.87,0.19,0.81,0.1,0.65
+493,Luz Libre #493,Vortex,Rock,0.93,0.49,0.08,0.55,0.2,0.69
+494,Pulso Libre #494,Kairo,Acustica,0.41,0.5,0.91,0.45,0.26,0.25
+495,Luz Intenso #495,Boreal,Lo-Fi Chill,0.34,0.69,0.81,0.47,0.76,0.37
+496,Ciudad Eterno #496,Los Andes,Electronica,0.96,0.82,0.09,0.54,0.52,0.84
+497,Orbita Eterno #497,Boreal,Urbano/Pop,0.88,0.84,0.21,0.7,0.1,0.56
+498,Eco Lejano #498,Marea,Rock,0.75,0.61,0.19,0.53,0.18,0.84
+499,Viento Intenso #499,Nora Vibe,Acustica,0.33,0.5,0.8,0.54,0.34,0.23
+500,Horizonte Libre #500,Aura,Lo-Fi Chill,0.3,0.57,0.67,0.21,0.92,0.53
+501,Viento Dorado #501,Vortex,Electronica,0.97,0.79,0.14,0.61,0.67,0.8
+502,Sombra Azul #502,Luna Nova,Urbano/Pop,0.72,0.84,0.08,0.63,0.04,0.79
+503,Viento Dorado #503,Vortex,Rock,0.94,0.52,0.14,0.73,0.33,0.83
+504,Pulso Lejano #504,Marea,Acustica,0.42,0.56,0.83,0.37,0.16,0.44
+505,Luz Perdido #505,Aura,Lo-Fi Chill,0.22,0.56,0.79,0.48,0.81,0.34
+506,Sombra Nocturno #506,Los Andes,Electronica,0.91,0.74,0.05,0.59,0.66,0.79
+507,Ritmo Perdido #507,Marea,Urbano/Pop,0.83,0.8,0.11,0.69,0.03,0.76
+508,Orbita Nocturno #508,Kairo,Rock,0.93,0.39,0.02,0.73,0.3,0.6
+509,Viento Eterno #509,Marea,Acustica,0.26,0.39,0.95,0.65,0.22,0.28
+510,Eco Intenso #510,Solaris,Lo-Fi Chill,0.22,0.68,0.64,0.41,0.85,0.53
+511,Noche Intenso #511,Aura,Electronica,0.87,0.87,0.03,0.89,0.71,0.86
+512,Ritmo Eterno #512,Luna Nova,Urbano/Pop,0.82,0.84,0.08,0.73,0.09,0.6
+513,Horizonte Perdido #513,Solaris,Rock,0.86,0.53,0.08,0.52,0.18,0.81
+514,Pulso Nocturno #514,Boreal,Acustica,0.23,0.35,0.74,0.51,0.12,0.23
+515,Horizonte Perdido #515,Vortex,Lo-Fi Chill,0.23,0.56,0.65,0.58,0.79,0.49
+516,Eco Libre #516,Marea,Electronica,0.83,0.92,0.1,0.71,0.54,0.87
+517,Horizonte Intenso #517,Eco Urbano,Urbano/Pop,0.66,0.77,0.09,0.68,0.03,0.76
+518,Fuego Lejano #518,Aura,Rock,0.81,0.46,0.12,0.66,0.24,0.72
+519,Pulso Azul #519,Nora Vibe,Acustica,0.32,0.49,0.85,0.69,0.14,0.3
+520,Viento Lejano #520,Marea,Lo-Fi Chill,0.37,0.56,0.7,0.45,0.78,0.3
+521,Pulso Libre #521,Eco Urbano,Electronica,0.91,0.91,0.02,0.56,0.5,0.83
+522,Horizonte Dorado #522,Eco Urbano,Urbano/Pop,0.81,0.81,0.16,0.9,0.04,0.7
+523,Verano Libre #523,Kairo,Rock,0.79,0.36,0.15,0.6,0.48,0.81
+524,Fuego Perdido #524,Kairo,Acustica,0.27,0.33,0.96,0.46,0.07,0.43
+525,Viento Suave #525,Los Andes,Lo-Fi Chill,0.18,0.5,0.83,0.55,0.82,0.32
+526,Horizonte Lejano #526,Kairo,Electronica,0.82,0.91,0.01,0.77,0.79,0.83
+527,Verano Lejano #527,Vortex,Urbano/Pop,0.88,0.88,0.08,0.93,0.06,0.7
+528,Verano Azul #528,Boreal,Rock,0.87,0.54,0.07,0.46,0.32,0.84
+529,Verano Dorado #529,Aura,Acustica,0.27,0.35,0.7,0.49,0.28,0.24
+530,Horizonte Lejano #530,Vortex,Lo-Fi Chill,0.1,0.73,0.93,0.39,0.75,0.38
+531,Horizonte Azul #531,Nora Vibe,Electronica,0.95,0.84,0.04,0.85,0.6,0.81
+532,Ritmo Libre #532,Boreal,Urbano/Pop,0.71,0.77,0.21,0.78,0.08,0.7
+533,Ritmo Dorado #533,Solaris,Rock,0.9,0.51,0.06,0.38,0.13,0.64
+534,Fuego Lejano #534,Eco Urbano,Acustica,0.29,0.51,0.84,0.39,0.1,0.49
+535,Noche Electrico #535,Los Andes,Lo-Fi Chill,0.18,0.49,0.75,0.2,0.77,0.25
+536,Luz Nocturno #536,Boreal,Electronica,0.86,0.9,0.15,0.69,0.76,0.83
+537,Eco Eterno #537,Solaris,Urbano/Pop,0.84,0.77,0.17,0.67,0.09,0.75
+538,Noche Suave #538,Nora Vibe,Rock,0.84,0.64,0.06,0.75,0.18,0.82
+539,Fuego Intenso #539,Nora Vibe,Acustica,0.29,0.5,0.79,0.4,0.24,0.21
+540,Viento Intenso #540,Los Andes,Lo-Fi Chill,0.18,0.64,0.67,0.56,0.96,0.32
+541,Fuego Perdido #541,Boreal,Electronica,0.86,0.74,0.05,0.55,0.76,0.75
+542,Noche Azul #542,Marea,Urbano/Pop,0.82,0.79,0.24,0.69,0.05,0.72
+543,Pulso Eterno #543,Luna Nova,Rock,0.83,0.4,0.11,0.35,0.3,0.7
+544,Viento Nocturno #544,Marea,Acustica,0.37,0.31,0.81,0.58,0.13,0.21
+545,Ritmo Lejano #545,Vortex,Lo-Fi Chill,0.19,0.66,0.67,0.27,0.83,0.47
+546,Horizonte Azul #546,Vortex,Electronica,0.83,0.83,0.07,0.83,0.64,0.86
+547,Ciudad Intenso #547,Boreal,Urbano/Pop,0.83,0.95,0.2,0.73,0.07,0.63
+548,Fuego Intenso #548,Boreal,Rock,0.79,0.55,0.16,0.37,0.21,0.72
+549,Pulso Suave #549,Los Andes,Acustica,0.31,0.32,0.93,0.31,0.31,0.26
+550,Verano Perdido #550,Los Andes,Lo-Fi Chill,0.11,0.64,0.74,0.4,0.9,0.43
+551,Noche Nocturno #551,Nora Vibe,Electronica,0.92,0.72,0.14,0.58,0.62,0.96
+552,Fuego Lejano #552,Luna Nova,Urbano/Pop,0.74,0.92,0.27,0.89,0.08,0.56
+553,Orbita Dorado #553,Vortex,Rock,0.76,0.37,0.07,0.73,0.48,0.63
+554,Ritmo Perdido #554,Vortex,Acustica,0.27,0.36,0.88,0.51,0.33,0.37
+555,Viento Libre #555,Los Andes,Lo-Fi Chill,0.33,0.62,0.84,0.48,0.85,0.28
+556,Eco Intenso #556,Boreal,Electronica,0.9,0.86,0.08,0.74,0.82,0.97
+557,Viento Nocturno #557,Aura,Urbano/Pop,0.75,0.9,0.26,0.71,0.03,0.69
+558,Sombra Intenso #558,Solaris,Rock,0.83,0.49,0.19,0.3,0.11,0.69
+559,Noche Intenso #559,Kairo,Acustica,0.45,0.39,0.78,0.35,0.31,0.21
+560,Ritmo Dorado #560,Vortex,Lo-Fi Chill,0.25,0.62,0.8,0.24,0.86,0.3
+561,Horizonte Nocturno #561,Eco Urbano,Electronica,0.85,0.76,0.05,0.73,0.66,0.8
+562,Fuego Nocturno #562,Marea,Urbano/Pop,0.69,0.94,0.22,0.8,0.09,0.7
+563,Horizonte Eterno #563,Eco Urbano,Rock,0.84,0.58,0.19,0.45,0.45,0.73
+564,Fuego Perdido #564,Eco Urbano,Acustica,0.43,0.49,0.88,0.27,0.21,0.3
+565,Orbita Electrico #565,Aura,Lo-Fi Chill,0.25,0.52,0.62,0.49,0.84,0.38
+566,Orbita Azul #566,Vortex,Electronica,0.82,0.81,0.12,0.56,0.55,0.86
+567,Ritmo Eterno #567,Vortex,Urbano/Pop,0.75,0.77,0.18,0.87,0.02,0.58
+568,Viento Perdido #568,Marea,Rock,0.84,0.52,0.12,0.75,0.31,0.67
+569,Horizonte Libre #569,Aura,Acustica,0.36,0.47,0.73,0.44,0.16,0.26
+570,Pulso Azul #570,Luna Nova,Lo-Fi Chill,0.33,0.5,0.72,0.53,0.94,0.44
+571,Verano Eterno #571,Nora Vibe,Electronica,0.84,0.79,0.12,0.84,0.45,0.76
+572,Orbita Electrico #572,Solaris,Urbano/Pop,0.65,0.91,0.08,0.76,0.01,0.6
+573,Viento Perdido #573,Nora Vibe,Rock,0.88,0.58,0.11,0.58,0.5,0.81
+574,Ciudad Eterno #574,Boreal,Acustica,0.32,0.5,0.71,0.33,0.14,0.44
+575,Orbita Dorado #575,Luna Nova,Lo-Fi Chill,0.24,0.73,0.62,0.46,0.91,0.52
+576,Pulso Suave #576,Luna Nova,Electronica,0.86,0.92,0.06,0.89,0.63,0.92
+577,Pulso Lejano #577,Eco Urbano,Urbano/Pop,0.78,0.79,0.18,0.76,0.09,0.56
+578,Luz Intenso #578,Solaris,Rock,0.83,0.47,0.04,0.46,0.24,0.79
+579,Luz Intenso #579,Solaris,Acustica,0.39,0.49,0.95,0.65,0.29,0.21
+580,Viento Dorado #580,Nora Vibe,Lo-Fi Chill,0.15,0.72,0.83,0.24,0.84,0.54
+581,Orbita Perdido #581,Boreal,Electronica,0.85,0.74,0.15,0.86,0.55,0.88
+582,Luz Electrico #582,Eco Urbano,Urbano/Pop,0.79,0.93,0.27,0.71,0.07,0.68
+583,Eco Libre #583,Kairo,Rock,0.9,0.52,0.04,0.33,0.31,0.82
+584,Eco Nocturno #584,Kairo,Acustica,0.37,0.53,0.95,0.44,0.17,0.33
+585,Ciudad Dorado #585,Kairo,Lo-Fi Chill,0.33,0.48,0.66,0.5,0.9,0.33
+586,Orbita Azul #586,Nora Vibe,Electronica,0.91,0.76,0.01,0.53,0.75,0.78
+587,Orbita Lejano #587,Aura,Urbano/Pop,0.7,0.84,0.17,0.66,0.03,0.65
+588,Noche Dorado #588,Boreal,Rock,0.8,0.55,0.05,0.39,0.17,0.89
+589,Verano Azul #589,Marea,Acustica,0.36,0.56,0.95,0.44,0.28,0.38
+590,Sombra Nocturno #590,Boreal,Lo-Fi Chill,0.28,0.67,0.81,0.41,0.96,0.49
+591,Viento Suave #591,Marea,Electronica,0.89,0.92,0.13,0.6,0.64,0.99
+592,Noche Intenso #592,Boreal,Urbano/Pop,0.78,0.9,0.06,0.7,0.05,0.63
+593,Horizonte Lejano #593,Kairo,Rock,0.85,0.53,0.02,0.53,0.16,0.85
+594,Verano Suave #594,Vortex,Acustica,0.18,0.53,0.96,0.56,0.09,0.32
+595,Verano Eterno #595,Kairo,Lo-Fi Chill,0.24,0.72,0.91,0.55,0.77,0.35
+596,Ciudad Electrico #596,Los Andes,Electronica,0.82,0.88,0.1,0.53,0.72,0.92
+597,Viento Azul #597,Kairo,Urbano/Pop,0.74,0.84,0.24,0.92,0.06,0.71
+598,Eco Electrico #598,Kairo,Rock,0.79,0.56,0.09,0.44,0.41,0.73
+599,Ciudad Electrico #599,Los Andes,Acustica,0.42,0.59,0.7,0.59,0.05,0.35
+600,Verano Intenso #600,Luna Nova,Lo-Fi Chill,0.28,0.6,0.68,0.46,0.86,0.38
+601,Orbita Azul #601,Luna Nova,Electronica,0.85,0.84,0.1,0.72,0.77,0.76
+602,Eco Eterno #602,Aura,Urbano/Pop,0.66,0.95,0.22,0.89,0.04,0.78
+603,Noche Suave #603,Boreal,Rock,0.98,0.4,0.06,0.6,0.38,0.77
+604,Viento Electrico #604,Marea,Acustica,0.37,0.41,0.71,0.6,0.15,0.47
+605,Fuego Libre #605,Vortex,Lo-Fi Chill,0.12,0.59,0.64,0.54,0.83,0.37
+606,Luz Perdido #606,Eco Urbano,Electronica,0.81,0.84,0.15,0.71,0.44,0.92
+607,Orbita Dorado #607,Boreal,Urbano/Pop,0.8,0.82,0.18,0.95,0.04,0.58
+608,Orbita Lejano #608,Vortex,Rock,0.92,0.5,0.16,0.7,0.19,0.69
+609,Luz Eterno #609,Los Andes,Acustica,0.16,0.49,0.73,0.63,0.29,0.5
+610,Sombra Eterno #610,Aura,Lo-Fi Chill,0.2,0.69,0.67,0.46,0.92,0.33
+611,Fuego Dorado #611,Solaris,Electronica,0.9,0.78,0.01,0.77,0.55,0.92
+612,Orbita Eterno #612,Kairo,Urbano/Pop,0.7,0.94,0.28,0.77,0.05,0.56
+613,Eco Lejano #613,Kairo,Rock,0.89,0.62,0.11,0.45,0.41,0.72
+614,Ritmo Eterno #614,Vortex,Acustica,0.24,0.52,0.79,0.49,0.11,0.41
+615,Pulso Suave #615,Kairo,Lo-Fi Chill,0.18,0.46,0.94,0.45,0.95,0.42
+616,Sombra Electrico #616,Eco Urbano,Electronica,0.82,0.9,0.05,0.84,0.72,0.82
+617,Fuego Lejano #617,Nora Vibe,Urbano/Pop,0.74,0.94,0.13,0.78,0.03,0.64
+618,Noche Perdido #618,Los Andes,Rock,0.85,0.36,0.1,0.53,0.18,0.88
+619,Ritmo Intenso #619,Solaris,Acustica,0.38,0.34,0.94,0.62,0.33,0.4
+620,Eco Perdido #620,Luna Nova,Lo-Fi Chill,0.24,0.66,0.78,0.2,0.97,0.46
+621,Orbita Suave #621,Aura,Electronica,0.89,0.71,0.08,0.76,0.54,0.89
+622,Horizonte Perdido #622,Aura,Urbano/Pop,0.7,0.82,0.18,0.87,0.07,0.62
+623,Eco Dorado #623,Los Andes,Rock,0.75,0.54,0.11,0.39,0.24,0.7
+624,Eco Dorado #624,Eco Urbano,Acustica,0.22,0.32,0.87,0.4,0.18,0.24
+625,Verano Eterno #625,Los Andes,Lo-Fi Chill,0.22,0.48,0.74,0.48,0.96,0.44
+626,Ritmo Lejano #626,Eco Urbano,Electronica,0.87,0.78,0.04,0.8,0.76,0.77
+627,Verano Azul #627,Kairo,Urbano/Pop,0.67,0.93,0.22,0.63,0.04,0.71
+628,Verano Lejano #628,Nora Vibe,Rock,0.97,0.39,0.18,0.42,0.25,0.66
+629,Ciudad Nocturno #629,Aura,Acustica,0.29,0.31,0.83,0.41,0.19,0.25
+630,Pulso Azul #630,Eco Urbano,Lo-Fi Chill,0.14,0.48,0.89,0.52,0.83,0.44
+631,Horizonte Intenso #631,Marea,Electronica,0.88,0.8,0.1,0.72,0.84,0.84
+632,Pulso Perdido #632,Eco Urbano,Urbano/Pop,0.76,0.98,0.19,0.72,0.07,0.59
+633,Ciudad Suave #633,Eco Urbano,Rock,0.94,0.38,0.12,0.45,0.14,0.73
+634,Horizonte Libre #634,Los Andes,Acustica,0.33,0.51,0.87,0.62,0.15,0.39
+635,Noche Suave #635,Nora Vibe,Lo-Fi Chill,0.35,0.72,0.92,0.45,0.75,0.29
+636,Eco Lejano #636,Vortex,Electronica,0.86,0.85,0.07,0.58,0.79,0.82
+637,Ciudad Dorado #637,Boreal,Urbano/Pop,0.83,0.96,0.3,0.8,0.07,0.68
+638,Eco Dorado #638,Luna Nova,Rock,0.83,0.51,0.02,0.62,0.43,0.71
+639,Horizonte Eterno #639,Nora Vibe,Acustica,0.28,0.48,0.88,0.57,0.17,0.33
+640,Luz Electrico #640,Marea,Lo-Fi Chill,0.14,0.62,0.9,0.34,0.85,0.34
+641,Ciudad Electrico #641,Kairo,Electronica,0.8,0.86,0.03,0.85,0.7,0.98
+642,Eco Suave #642,Kairo,Urbano/Pop,0.81,0.85,0.16,0.88,0.06,0.66
+643,Eco Lejano #643,Vortex,Rock,0.85,0.6,0.08,0.4,0.27,0.6
+644,Verano Perdido #644,Vortex,Acustica,0.23,0.58,0.86,0.27,0.06,0.34
+645,Pulso Suave #645,Eco Urbano,Lo-Fi Chill,0.24,0.66,0.65,0.49,0.99,0.55
+646,Horizonte Lejano #646,Vortex,Electronica,0.81,0.92,0.02,0.69,0.73,0.98
+647,Fuego Intenso #647,Eco Urbano,Urbano/Pop,0.73,0.76,0.14,0.87,0.05,0.68
+648,Verano Azul #648,Aura,Rock,0.85,0.64,0.16,0.43,0.11,0.88
+649,Ritmo Dorado #649,Eco Urbano,Acustica,0.23,0.49,0.86,0.51,0.25,0.29
+650,Ritmo Azul #650,Luna Nova,Lo-Fi Chill,0.19,0.47,0.78,0.54,0.82,0.29
+651,Horizonte Dorado #651,Solaris,Electronica,0.8,0.73,0.03,0.74,0.47,0.86
+652,Eco Dorado #652,Nora Vibe,Urbano/Pop,0.77,0.93,0.27,0.72,0.02,0.59
+653,Eco Lejano #653,Boreal,Rock,0.93,0.42,0.09,0.59,0.18,0.82
+654,Pulso Eterno #654,Solaris,Acustica,0.38,0.33,0.75,0.43,0.14,0.42
+655,Viento Perdido #655,Boreal,Lo-Fi Chill,0.31,0.57,0.69,0.41,0.85,0.34
+656,Verano Libre #656,Aura,Electronica,0.98,0.87,0.02,0.87,0.69,0.98
+657,Sombra Azul #657,Solaris,Urbano/Pop,0.73,0.81,0.07,0.83,0.05,0.74
+658,Ritmo Perdido #658,Eco Urbano,Rock,0.93,0.51,0.14,0.75,0.23,0.6
+659,Noche Suave #659,Luna Nova,Acustica,0.27,0.46,0.89,0.41,0.27,0.28
+660,Noche Eterno #660,Eco Urbano,Lo-Fi Chill,0.13,0.73,0.83,0.53,0.98,0.44
+661,Ritmo Suave #661,Los Andes,Electronica,0.96,0.73,0.1,0.86,0.65,0.98
+662,Fuego Electrico #662,Solaris,Urbano/Pop,0.72,0.9,0.07,0.76,0.1,0.74
+663,Ritmo Nocturno #663,Solaris,Rock,0.79,0.37,0.16,0.47,0.23,0.62
+664,Horizonte Electrico #664,Marea,Acustica,0.17,0.59,0.76,0.43,0.24,0.23
+665,Viento Libre #665,Nora Vibe,Lo-Fi Chill,0.28,0.48,0.75,0.3,0.76,0.27
+666,Ritmo Dorado #666,Marea,Electronica,0.8,0.82,0.1,0.5,0.42,0.84
+667,Eco Nocturno #667,Boreal,Urbano/Pop,0.79,0.87,0.28,0.77,0.05,0.76
+668,Fuego Intenso #668,Nora Vibe,Rock,0.75,0.64,0.17,0.52,0.33,0.88
+669,Pulso Nocturno #669,Solaris,Acustica,0.27,0.49,0.97,0.29,0.21,0.49
+670,Fuego Lejano #670,Solaris,Lo-Fi Chill,0.29,0.5,0.61,0.35,0.8,0.46
+671,Fuego Nocturno #671,Marea,Electronica,0.82,0.86,0.11,0.56,0.49,0.92
+672,Orbita Perdido #672,Marea,Urbano/Pop,0.75,0.93,0.21,0.77,0.1,0.75
+673,Noche Eterno #673,Aura,Rock,0.76,0.59,0.02,0.35,0.42,0.8
+674,Verano Intenso #674,Kairo,Acustica,0.37,0.37,0.72,0.58,0.2,0.21
+675,Orbita Eterno #675,Nora Vibe,Lo-Fi Chill,0.31,0.49,0.66,0.22,0.82,0.49
+676,Verano Azul #676,Kairo,Electronica,0.96,0.72,0.12,0.55,0.67,0.9
+677,Fuego Perdido #677,Boreal,Urbano/Pop,0.73,0.94,0.23,0.74,0.02,0.72
+678,Viento Electrico #678,Aura,Rock,0.94,0.59,0.16,0.57,0.23,0.64
+679,Eco Libre #679,Kairo,Acustica,0.36,0.47,0.82,0.67,0.06,0.23
+680,Ciudad Azul #680,Boreal,Lo-Fi Chill,0.33,0.45,0.77,0.2,0.79,0.28
+681,Ciudad Azul #681,Solaris,Electronica,0.88,0.9,0.12,0.78,0.49,0.9
+682,Viento Lejano #682,Boreal,Urbano/Pop,0.71,0.79,0.22,0.81,0.07,0.7
+683,Fuego Dorado #683,Aura,Rock,0.85,0.52,0.05,0.74,0.49,0.79
+684,Viento Intenso #684,Nora Vibe,Acustica,0.29,0.49,0.76,0.27,0.08,0.24
+685,Verano Lejano #685,Kairo,Lo-Fi Chill,0.15,0.73,0.62,0.35,0.8,0.33
+686,Orbita Lejano #686,Luna Nova,Electronica,0.82,0.71,0.09,0.56,0.41,0.87
+687,Fuego Perdido #687,Marea,Urbano/Pop,0.8,0.82,0.1,0.84,0.04,0.74
+688,Pulso Perdido #688,Los Andes,Rock,0.8,0.47,0.05,0.7,0.13,0.78
+689,Noche Libre #689,Kairo,Acustica,0.21,0.48,0.75,0.42,0.19,0.26
+690,Pulso Dorado #690,Nora Vibe,Lo-Fi Chill,0.2,0.46,0.8,0.31,0.78,0.39
+691,Sombra Electrico #691,Aura,Electronica,0.84,0.77,0.03,0.82,0.83,0.97
+692,Orbita Intenso #692,Nora Vibe,Urbano/Pop,0.67,0.95,0.17,0.95,0.06,0.76
+693,Horizonte Eterno #693,Boreal,Rock,0.92,0.42,0.07,0.56,0.46,0.78
+694,Eco Azul #694,Luna Nova,Acustica,0.28,0.31,0.98,0.58,0.2,0.33
+695,Sombra Lejano #695,Los Andes,Lo-Fi Chill,0.24,0.52,0.8,0.2,0.93,0.53
+696,Eco Nocturno #696,Solaris,Electronica,0.85,0.95,0.01,0.77,0.47,0.86
+697,Orbita Azul #697,Luna Nova,Urbano/Pop,0.89,0.86,0.08,0.85,0.03,0.77
+698,Ciudad Lejano #698,Luna Nova,Rock,0.95,0.37,0.18,0.45,0.11,0.73
+699,Horizonte Azul #699,Vortex,Acustica,0.32,0.36,0.89,0.53,0.15,0.48
+700,Viento Nocturno #700,Luna Nova,Lo-Fi Chill,0.13,0.56,0.82,0.35,0.79,0.42
+701,Fuego Intenso #701,Nora Vibe,Electronica,0.83,0.78,0.09,0.76,0.73,0.93
+702,Ritmo Perdido #702,Nora Vibe,Urbano/Pop,0.73,0.96,0.18,0.75,0.01,0.64
+703,Verano Lejano #703,Vortex,Rock,0.87,0.39,0.14,0.61,0.31,0.69
+704,Orbita Nocturno #704,Los Andes,Acustica,0.21,0.57,0.72,0.43,0.1,0.49
+705,Fuego Suave #705,Kairo,Lo-Fi Chill,0.18,0.66,0.77,0.55,0.87,0.44
+706,Horizonte Libre #706,Vortex,Electronica,0.98,0.82,0.07,0.8,0.41,0.8
+707,Noche Perdido #707,Vortex,Urbano/Pop,0.81,0.84,0.14,0.83,0.04,0.7
+708,Ritmo Intenso #708,Vortex,Rock,0.85,0.44,0.04,0.66,0.17,0.68
+709,Verano Nocturno #709,Solaris,Acustica,0.38,0.31,0.8,0.46,0.1,0.48
+710,Ritmo Intenso #710,Solaris,Lo-Fi Chill,0.15,0.5,0.85,0.56,0.94,0.3
+711,Fuego Eterno #711,Aura,Electronica,0.91,0.81,0.06,0.58,0.72,0.91
+712,Pulso Electrico #712,Aura,Urbano/Pop,0.76,0.97,0.18,0.64,0.01,0.78
+713,Eco Lejano #713,Aura,Rock,0.79,0.64,0.11,0.53,0.36,0.69
+714,Horizonte Azul #714,Kairo,Acustica,0.39,0.52,0.96,0.4,0.08,0.34
+715,Noche Electrico #715,Vortex,Lo-Fi Chill,0.14,0.46,0.82,0.29,0.84,0.35
+716,Orbita Perdido #716,Eco Urbano,Electronica,0.9,0.9,0.12,0.58,0.44,0.95
+717,Ciudad Suave #717,Vortex,Urbano/Pop,0.75,0.86,0.2,0.78,0.02,0.72
+718,Sombra Electrico #718,Boreal,Rock,0.84,0.46,0.06,0.46,0.49,0.86
+719,Fuego Perdido #719,Marea,Acustica,0.37,0.42,0.82,0.32,0.27,0.47
+720,Ritmo Libre #720,Kairo,Lo-Fi Chill,0.35,0.63,0.65,0.32,0.99,0.41
+721,Pulso Suave #721,Eco Urbano,Electronica,0.94,0.72,0.07,0.87,0.59,0.88
+722,Ritmo Azul #722,Kairo,Urbano/Pop,0.7,0.94,0.12,0.77,0.08,0.63
+723,Orbita Dorado #723,Marea,Rock,0.88,0.49,0.02,0.3,0.21,0.89
+724,Ciudad Lejano #724,Los Andes,Acustica,0.35,0.57,0.82,0.47,0.26,0.27
+725,Fuego Dorado #725,Marea,Lo-Fi Chill,0.4,0.47,0.86,0.43,0.89,0.51
+726,Ciudad Lejano #726,Los Andes,Electronica,0.87,0.88,0.01,0.6,0.66,0.79
+727,Verano Electrico #727,Aura,Urbano/Pop,0.69,0.81,0.15,0.92,0.04,0.62
+728,Viento Suave #728,Vortex,Rock,0.79,0.54,0.16,0.57,0.17,0.7
+729,Pulso Dorado #729,Solaris,Acustica,0.36,0.51,0.73,0.51,0.3,0.2
+730,Viento Dorado #730,Aura,Lo-Fi Chill,0.33,0.57,0.92,0.27,0.8,0.4
+731,Luz Intenso #731,Eco Urbano,Electronica,0.93,0.94,0.13,0.79,0.72,0.94
+732,Sombra Lejano #732,Los Andes,Urbano/Pop,0.68,0.78,0.05,0.72,0.07,0.58
+733,Verano Azul #733,Vortex,Rock,0.93,0.45,0.14,0.31,0.43,0.67
+734,Ritmo Electrico #734,Nora Vibe,Acustica,0.24,0.36,0.97,0.44,0.28,0.23
+735,Noche Lejano #735,Boreal,Lo-Fi Chill,0.11,0.48,0.88,0.41,0.76,0.29
+736,Horizonte Eterno #736,Los Andes,Electronica,0.86,0.7,0.02,0.55,0.67,0.89
+737,Luz Electrico #737,Aura,Urbano/Pop,0.66,0.78,0.24,0.7,0.06,0.64
+738,Viento Azul #738,Nora Vibe,Rock,0.87,0.37,0.17,0.64,0.31,0.81
+739,Horizonte Electrico #739,Vortex,Acustica,0.15,0.52,0.96,0.66,0.31,0.34
+740,Ritmo Azul #740,Kairo,Lo-Fi Chill,0.23,0.74,0.66,0.34,0.84,0.31
+741,Luz Libre #741,Los Andes,Electronica,0.94,0.78,0.08,0.71,0.62,0.84
+742,Horizonte Intenso #742,Luna Nova,Urbano/Pop,0.67,0.86,0.15,0.76,0.08,0.72
+743,Verano Perdido #743,Vortex,Rock,0.84,0.65,0.09,0.69,0.46,0.84
+744,Ciudad Nocturno #744,Kairo,Acustica,0.15,0.5,0.89,0.43,0.21,0.4
+745,Fuego Electrico #745,Boreal,Lo-Fi Chill,0.22,0.63,0.64,0.57,0.98,0.27
+746,Luz Nocturno #746,Nora Vibe,Electronica,0.91,0.95,0.03,0.84,0.73,0.82
+747,Ritmo Azul #747,Eco Urbano,Urbano/Pop,0.72,0.93,0.21,0.74,0.05,0.7
+748,Sombra Lejano #748,Vortex,Rock,0.81,0.58,0.03,0.41,0.3,0.79
+749,Eco Eterno #749,Los Andes,Acustica,0.37,0.55,0.84,0.26,0.1,0.38
+750,Pulso Electrico #750,Solaris,Lo-Fi Chill,0.29,0.48,0.63,0.5,0.93,0.49
+751,Luz Dorado #751,Marea,Electronica,0.89,0.77,0.06,0.84,0.65,0.98
+752,Noche Libre #752,Los Andes,Urbano/Pop,0.75,0.82,0.14,0.76,0.01,0.69
+753,Horizonte Electrico #753,Marea,Rock,0.85,0.44,0.08,0.64,0.33,0.75
+754,Viento Intenso #754,Eco Urbano,Acustica,0.29,0.47,0.74,0.28,0.13,0.38
+755,Sombra Azul #755,Aura,Lo-Fi Chill,0.33,0.54,0.62,0.44,0.78,0.36
+756,Ritmo Azul #756,Luna Nova,Electronica,0.95,0.86,0.06,0.67,0.85,0.85
+757,Noche Perdido #757,Nora Vibe,Urbano/Pop,0.71,0.82,0.07,0.84,0.09,0.58
+758,Eco Eterno #758,Vortex,Rock,0.83,0.49,0.17,0.56,0.46,0.68
+759,Ritmo Lejano #759,Eco Urbano,Acustica,0.16,0.39,0.86,0.4,0.08,0.35
+760,Ritmo Perdido #760,Aura,Lo-Fi Chill,0.25,0.69,0.83,0.27,0.82,0.54
+761,Luz Lejano #761,Los Andes,Electronica,0.96,0.83,0.05,0.52,0.85,0.85
+762,Luz Azul #762,Los Andes,Urbano/Pop,0.83,0.88,0.2,0.7,0.06,0.68
+763,Sombra Perdido #763,Aura,Rock,0.93,0.55,0.07,0.66,0.27,0.76
+764,Luz Libre #764,Boreal,Acustica,0.23,0.45,0.89,0.5,0.31,0.39
+765,Viento Electrico #765,Eco Urbano,Lo-Fi Chill,0.25,0.65,0.89,0.58,0.81,0.44
+766,Orbita Libre #766,Eco Urbano,Electronica,0.94,0.71,0.04,0.68,0.51,0.93
+767,Horizonte Libre #767,Boreal,Urbano/Pop,0.73,0.94,0.07,0.67,0.05,0.76
+768,Ciudad Electrico #768,Solaris,Rock,0.91,0.42,0.06,0.37,0.11,0.84
+769,Horizonte Lejano #769,Marea,Acustica,0.32,0.43,0.88,0.27,0.1,0.24
+770,Horizonte Dorado #770,Vortex,Lo-Fi Chill,0.15,0.71,0.94,0.39,0.75,0.51
+771,Fuego Nocturno #771,Eco Urbano,Electronica,0.86,0.72,0.14,0.86,0.7,0.96
+772,Sombra Electrico #772,Nora Vibe,Urbano/Pop,0.68,0.92,0.28,0.78,0.08,0.79
+773,Viento Dorado #773,Marea,Rock,0.95,0.42,0.03,0.66,0.23,0.78
+774,Sombra Perdido #774,Boreal,Acustica,0.22,0.33,0.76,0.37,0.17,0.46
+775,Noche Lejano #775,Vortex,Lo-Fi Chill,0.21,0.73,0.71,0.37,0.91,0.54
+776,Eco Nocturno #776,Marea,Electronica,0.94,0.91,0.01,0.89,0.67,0.95
+777,Ciudad Eterno #777,Nora Vibe,Urbano/Pop,0.71,0.84,0.21,0.85,0.09,0.72
+778,Viento Perdido #778,Marea,Rock,0.84,0.62,0.08,0.74,0.2,0.63
+779,Luz Dorado #779,Nora Vibe,Acustica,0.41,0.35,0.82,0.39,0.29,0.39
+780,Noche Dorado #780,Los Andes,Lo-Fi Chill,0.35,0.73,0.76,0.37,0.95,0.47
+781,Fuego Electrico #781,Solaris,Electronica,0.9,0.79,0.09,0.83,0.73,0.86
+782,Noche Eterno #782,Kairo,Urbano/Pop,0.81,0.93,0.08,0.74,0.07,0.63
+783,Fuego Suave #783,Kairo,Rock,0.81,0.56,0.16,0.59,0.15,0.78
+784,Sombra Nocturno #784,Marea,Acustica,0.29,0.52,0.77,0.56,0.3,0.44
+785,Luz Suave #785,Boreal,Lo-Fi Chill,0.21,0.57,0.73,0.53,0.89,0.26
+786,Noche Intenso #786,Eco Urbano,Electronica,0.92,0.93,0.15,0.58,0.72,0.79
+787,Sombra Azul #787,Boreal,Urbano/Pop,0.8,0.78,0.29,0.66,0.06,0.55
+788,Viento Libre #788,Marea,Rock,0.94,0.5,0.05,0.39,0.48,0.84
+789,Horizonte Dorado #789,Marea,Acustica,0.26,0.43,0.76,0.35,0.3,0.42
+790,Luz Libre #790,Kairo,Lo-Fi Chill,0.22,0.49,0.7,0.3,0.9,0.52
+791,Pulso Azul #791,Marea,Electronica,0.82,0.82,0.13,0.89,0.58,0.8
+792,Sombra Libre #792,Eco Urbano,Urbano/Pop,0.71,0.77,0.06,0.72,0.03,0.78
+793,Orbita Azul #793,Luna Nova,Rock,0.75,0.5,0.08,0.74,0.37,0.64
+794,Viento Eterno #794,Eco Urbano,Acustica,0.2,0.35,0.84,0.4,0.19,0.23
+795,Ritmo Intenso #795,Boreal,Lo-Fi Chill,0.14,0.49,0.62,0.25,0.96,0.5
+796,Ritmo Nocturno #796,Boreal,Electronica,0.85,0.92,0.1,0.8,0.52,0.83
+797,Eco Nocturno #797,Marea,Urbano/Pop,0.84,0.78,0.26,0.83,0.08,0.56
+798,Eco Eterno #798,Nora Vibe,Rock,0.79,0.49,0.04,0.51,0.15,0.87
+799,Verano Eterno #799,Marea,Acustica,0.26,0.51,0.84,0.47,0.3,0.46
+800,Fuego Nocturno #800,Los Andes,Lo-Fi Chill,0.16,0.54,0.89,0.5,0.95,0.42
+801,Ciudad Azul #801,Nora Vibe,Electronica,0.91,0.94,0.08,0.73,0.59,0.77
+802,Verano Suave #802,Aura,Urbano/Pop,0.66,0.91,0.22,0.74,0.06,0.79
+803,Pulso Electrico #803,Luna Nova,Rock,0.77,0.6,0.14,0.5,0.48,0.78
+804,Noche Nocturno #804,Luna Nova,Acustica,0.35,0.59,0.79,0.58,0.27,0.49
+805,Orbita Electrico #805,Nora Vibe,Lo-Fi Chill,0.36,0.69,0.7,0.52,0.93,0.41
+806,Orbita Libre #806,Los Andes,Electronica,0.88,0.74,0.15,0.85,0.44,0.95
+807,Eco Libre #807,Boreal,Urbano/Pop,0.72,0.92,0.21,0.64,0.05,0.66
+808,Horizonte Azul #808,Kairo,Rock,0.83,0.38,0.08,0.39,0.28,0.72
+809,Horizonte Azul #809,Eco Urbano,Acustica,0.28,0.53,0.93,0.53,0.18,0.33
+810,Noche Intenso #810,Aura,Lo-Fi Chill,0.39,0.65,0.83,0.49,0.97,0.41
+811,Ciudad Intenso #811,Los Andes,Electronica,0.86,0.81,0.14,0.69,0.47,0.78
+812,Horizonte Perdido #812,Vortex,Urbano/Pop,0.76,0.88,0.19,0.92,0.06,0.68
+813,Sombra Suave #813,Marea,Rock,0.9,0.52,0.06,0.41,0.13,0.75
+814,Fuego Lejano #814,Kairo,Acustica,0.39,0.55,0.71,0.44,0.26,0.29
+815,Ritmo Lejano #815,Marea,Lo-Fi Chill,0.29,0.53,0.94,0.55,0.79,0.31
+816,Ritmo Azul #816,Solaris,Electronica,0.97,0.73,0.08,0.5,0.45,0.79
+817,Verano Lejano #817,Boreal,Urbano/Pop,0.87,0.97,0.2,0.77,0.07,0.79
+818,Pulso Libre #818,Solaris,Rock,0.77,0.39,0.05,0.67,0.38,0.66
+819,Noche Perdido #819,Marea,Acustica,0.34,0.49,0.82,0.53,0.29,0.26
+820,Horizonte Lejano #820,Kairo,Lo-Fi Chill,0.24,0.46,0.66,0.26,0.92,0.54
+821,Verano Eterno #821,Marea,Electronica,0.91,0.75,0.09,0.83,0.42,0.75
+822,Ciudad Libre #822,Boreal,Urbano/Pop,0.86,0.92,0.2,0.79,0.04,0.67
+823,Verano Intenso #823,Eco Urbano,Rock,0.92,0.63,0.18,0.69,0.19,0.62
+824,Noche Libre #824,Eco Urbano,Acustica,0.24,0.32,0.95,0.44,0.19,0.35
+825,Ciudad Nocturno #825,Marea,Lo-Fi Chill,0.31,0.46,0.7,0.28,0.83,0.32
+826,Luz Azul #826,Aura,Electronica,0.98,0.91,0.11,0.69,0.8,0.92
+827,Sombra Libre #827,Aura,Urbano/Pop,0.85,0.93,0.26,0.82,0.04,0.74
+828,Ciudad Lejano #828,Kairo,Rock,0.79,0.4,0.1,0.66,0.48,0.75
+829,Luz Perdido #829,Vortex,Acustica,0.16,0.31,0.95,0.41,0.1,0.45
+830,Viento Eterno #830,Los Andes,Lo-Fi Chill,0.2,0.48,0.68,0.42,0.87,0.55
+831,Pulso Eterno #831,Vortex,Electronica,0.85,0.74,0.11,0.71,0.7,0.92
+832,Verano Lejano #832,Los Andes,Urbano/Pop,0.89,0.93,0.2,0.9,0.02,0.69
+833,Viento Suave #833,Kairo,Rock,0.89,0.61,0.18,0.37,0.22,0.73
+834,Viento Lejano #834,Los Andes,Acustica,0.2,0.41,0.93,0.31,0.11,0.49
+835,Noche Perdido #835,Marea,Lo-Fi Chill,0.2,0.6,0.63,0.35,0.93,0.36
+836,Ciudad Perdido #836,Kairo,Electronica,0.94,0.83,0.12,0.56,0.59,0.97
+837,Verano Intenso #837,Aura,Urbano/Pop,0.89,0.85,0.24,0.85,0.06,0.57
+838,Pulso Nocturno #838,Boreal,Rock,0.98,0.4,0.02,0.64,0.36,0.79
+839,Orbita Eterno #839,Vortex,Acustica,0.44,0.43,0.95,0.57,0.31,0.42
+840,Pulso Nocturno #840,Luna Nova,Lo-Fi Chill,0.35,0.72,0.81,0.26,0.85,0.44
+841,Viento Azul #841,Eco Urbano,Electronica,0.92,0.87,0.13,0.81,0.58,0.8
+842,Horizonte Suave #842,Luna Nova,Urbano/Pop,0.78,0.84,0.23,0.91,0.06,0.69
+843,Luz Suave #843,Vortex,Rock,0.88,0.51,0.15,0.37,0.11,0.84
+844,Orbita Dorado #844,Nora Vibe,Acustica,0.4,0.39,0.82,0.48,0.27,0.45
+845,Horizonte Intenso #845,Aura,Lo-Fi Chill,0.14,0.68,0.93,0.38,0.89,0.25
+846,Pulso Perdido #846,Eco Urbano,Electronica,0.91,0.92,0.1,0.71,0.67,0.83
+847,Horizonte Azul #847,Kairo,Urbano/Pop,0.83,0.87,0.11,0.71,0.06,0.76
+848,Pulso Lejano #848,Los Andes,Rock,0.78,0.48,0.09,0.34,0.27,0.64
+849,Luz Lejano #849,Los Andes,Acustica,0.26,0.46,0.86,0.48,0.17,0.28
+850,Verano Libre #850,Marea,Lo-Fi Chill,0.31,0.73,0.86,0.37,0.79,0.4
+851,Verano Lejano #851,Kairo,Electronica,0.98,0.83,0.08,0.78,0.6,0.76
+852,Eco Intenso #852,Aura,Urbano/Pop,0.88,0.78,0.26,0.64,0.04,0.62
+853,Viento Electrico #853,Los Andes,Rock,0.84,0.65,0.07,0.52,0.42,0.64
+854,Orbita Libre #854,Luna Nova,Acustica,0.43,0.39,0.78,0.33,0.27,0.2
+855,Viento Nocturno #855,Los Andes,Lo-Fi Chill,0.36,0.58,0.8,0.43,0.97,0.48
+856,Verano Azul #856,Kairo,Electronica,0.94,0.83,0.07,0.68,0.6,0.96
+857,Pulso Suave #857,Eco Urbano,Urbano/Pop,0.82,0.84,0.11,0.74,0.06,0.79
+858,Verano Dorado #858,Los Andes,Rock,0.95,0.56,0.12,0.66,0.38,0.77
+859,Fuego Intenso #859,Los Andes,Acustica,0.21,0.49,0.86,0.27,0.22,0.26
+860,Verano Intenso #860,Luna Nova,Lo-Fi Chill,0.14,0.73,0.66,0.21,0.94,0.32
+861,Ritmo Azul #861,Marea,Electronica,0.82,0.83,0.05,0.74,0.62,0.97
+862,Pulso Libre #862,Kairo,Urbano/Pop,0.75,0.95,0.13,0.69,0.02,0.57
+863,Eco Dorado #863,Kairo,Rock,0.79,0.58,0.04,0.73,0.37,0.62
+864,Pulso Electrico #864,Luna Nova,Acustica,0.36,0.39,0.73,0.31,0.32,0.28
+865,Fuego Eterno #865,Nora Vibe,Lo-Fi Chill,0.17,0.63,0.68,0.4,0.87,0.53
+866,Horizonte Eterno #866,Aura,Electronica,0.89,0.8,0.08,0.66,0.51,0.96
+867,Horizonte Intenso #867,Eco Urbano,Urbano/Pop,0.82,0.81,0.19,0.87,0.04,0.65
+868,Fuego Intenso #868,Nora Vibe,Rock,0.93,0.39,0.11,0.38,0.2,0.89
+869,Viento Lejano #869,Luna Nova,Acustica,0.15,0.44,0.93,0.38,0.34,0.2
+870,Verano Dorado #870,Eco Urbano,Lo-Fi Chill,0.18,0.65,0.95,0.54,0.8,0.5
+871,Horizonte Eterno #871,Kairo,Electronica,0.94,0.84,0.05,0.66,0.46,0.78
+872,Viento Dorado #872,Boreal,Urbano/Pop,0.7,0.87,0.25,0.91,0.1,0.71
+873,Ritmo Lejano #873,Solaris,Rock,0.81,0.64,0.07,0.51,0.34,0.6
+874,Ritmo Electrico #874,Luna Nova,Acustica,0.33,0.3,0.7,0.33,0.22,0.41
+875,Verano Libre #875,Vortex,Lo-Fi Chill,0.12,0.71,0.83,0.42,0.96,0.49
+876,Verano Suave #876,Aura,Electronica,0.98,0.79,0.09,0.65,0.78,0.94
+877,Noche Suave #877,Marea,Urbano/Pop,0.74,0.79,0.05,0.86,0.08,0.72
+878,Ritmo Nocturno #878,Nora Vibe,Rock,0.77,0.53,0.07,0.62,0.19,0.75
+879,Pulso Eterno #879,Solaris,Acustica,0.3,0.51,0.87,0.25,0.35,0.39
+880,Fuego Dorado #880,Eco Urbano,Lo-Fi Chill,0.25,0.5,0.67,0.5,0.91,0.43
+881,Eco Suave #881,Eco Urbano,Electronica,0.82,0.72,0.05,0.73,0.5,0.88
+882,Horizonte Perdido #882,Luna Nova,Urbano/Pop,0.9,0.91,0.18,0.69,0.06,0.66
+883,Sombra Eterno #883,Aura,Rock,0.85,0.65,0.06,0.61,0.29,0.71
+884,Noche Perdido #884,Luna Nova,Acustica,0.23,0.43,0.83,0.25,0.11,0.22
+885,Orbita Eterno #885,Nora Vibe,Lo-Fi Chill,0.39,0.58,0.63,0.3,0.79,0.34
+886,Ciudad Suave #886,Luna Nova,Electronica,0.89,0.9,0.09,0.75,0.55,0.81
+887,Fuego Lejano #887,Nora Vibe,Urbano/Pop,0.89,0.94,0.26,0.78,0.03,0.57
+888,Orbita Azul #888,Marea,Rock,0.93,0.54,0.12,0.34,0.12,0.61
+889,Pulso Suave #889,Kairo,Acustica,0.17,0.54,0.72,0.52,0.18,0.23
+890,Noche Intenso #890,Luna Nova,Lo-Fi Chill,0.19,0.56,0.63,0.5,0.81,0.43
+891,Ciudad Azul #891,Luna Nova,Electronica,0.89,0.82,0.07,0.75,0.45,0.91
+892,Ciudad Eterno #892,Marea,Urbano/Pop,0.78,0.89,0.08,0.6,0.07,0.7
+893,Luz Azul #893,Kairo,Rock,0.9,0.43,0.09,0.63,0.28,0.67
+894,Noche Eterno #894,Kairo,Acustica,0.24,0.43,0.97,0.59,0.14,0.47
+895,Eco Electrico #895,Marea,Lo-Fi Chill,0.19,0.55,0.73,0.2,0.89,0.45
+896,Noche Perdido #896,Vortex,Electronica,0.96,0.84,0.02,0.64,0.84,0.9
+897,Luz Suave #897,Aura,Urbano/Pop,0.7,0.86,0.22,0.76,0.07,0.76
+898,Orbita Nocturno #898,Eco Urbano,Rock,0.82,0.45,0.03,0.69,0.46,0.75
+899,Noche Perdido #899,Nora Vibe,Acustica,0.29,0.36,0.83,0.6,0.29,0.44
+900,Sombra Perdido #900,Boreal,Lo-Fi Chill,0.16,0.75,0.73,0.23,0.76,0.28
+901,Horizonte Lejano #901,Nora Vibe,Electronica,0.92,0.93,0.06,0.89,0.49,0.82
+902,Luz Dorado #902,Kairo,Urbano/Pop,0.73,0.88,0.09,0.61,0.09,0.78
+903,Noche Electrico #903,Boreal,Rock,0.9,0.62,0.07,0.39,0.28,0.71
+904,Pulso Electrico #904,Vortex,Acustica,0.44,0.6,0.95,0.65,0.07,0.24
+905,Eco Perdido #905,Nora Vibe,Lo-Fi Chill,0.26,0.66,0.71,0.37,0.9,0.53
+906,Orbita Azul #906,Nora Vibe,Electronica,0.96,0.77,0.03,0.6,0.68,0.82
+907,Eco Intenso #907,Eco Urbano,Urbano/Pop,0.87,0.8,0.07,0.76,0.07,0.57
+908,Viento Libre #908,Vortex,Rock,0.84,0.51,0.04,0.62,0.31,0.74
+909,Verano Lejano #909,Solaris,Acustica,0.32,0.49,0.92,0.54,0.11,0.47
+910,Verano Perdido #910,Boreal,Lo-Fi Chill,0.17,0.58,0.73,0.26,0.95,0.33
+911,Fuego Electrico #911,Los Andes,Electronica,0.86,0.83,0.04,0.52,0.63,0.83
+912,Verano Lejano #912,Boreal,Urbano/Pop,0.75,0.94,0.13,0.73,0.03,0.61
+913,Ciudad Suave #913,Aura,Rock,0.96,0.44,0.11,0.55,0.13,0.68
+914,Luz Suave #914,Los Andes,Acustica,0.17,0.31,0.76,0.34,0.15,0.29
+915,Ciudad Dorado #915,Nora Vibe,Lo-Fi Chill,0.31,0.75,0.95,0.5,0.93,0.52
+916,Noche Dorado #916,Solaris,Electronica,0.96,0.9,0.07,0.66,0.66,0.91
+917,Verano Intenso #917,Kairo,Urbano/Pop,0.87,0.8,0.23,0.67,0.03,0.7
+918,Viento Lejano #918,Marea,Rock,0.83,0.38,0.17,0.49,0.48,0.73
+919,Verano Lejano #919,Vortex,Acustica,0.16,0.34,0.94,0.39,0.27,0.35
+920,Ciudad Nocturno #920,Aura,Lo-Fi Chill,0.17,0.58,0.86,0.51,0.92,0.34
+921,Orbita Eterno #921,Eco Urbano,Electronica,0.95,0.93,0.03,0.88,0.55,0.9
+922,Orbita Azul #922,Eco Urbano,Urbano/Pop,0.87,0.98,0.1,0.74,0.06,0.6
+923,Fuego Nocturno #923,Eco Urbano,Rock,0.97,0.54,0.07,0.38,0.37,0.65
+924,Ritmo Azul #924,Marea,Acustica,0.16,0.36,0.96,0.42,0.11,0.29
+925,Viento Suave #925,Marea,Lo-Fi Chill,0.12,0.61,0.66,0.54,0.85,0.3
+926,Fuego Electrico #926,Vortex,Electronica,0.88,0.89,0.06,0.86,0.49,0.96
+927,Horizonte Libre #927,Marea,Urbano/Pop,0.69,0.88,0.13,0.67,0.07,0.66
+928,Luz Eterno #928,Kairo,Rock,0.85,0.6,0.12,0.41,0.23,0.77
+929,Verano Lejano #929,Marea,Acustica,0.32,0.52,0.78,0.65,0.19,0.41
+930,Ritmo Dorado #930,Boreal,Lo-Fi Chill,0.28,0.69,0.66,0.3,0.97,0.47
+931,Verano Libre #931,Kairo,Electronica,0.93,0.72,0.11,0.52,0.8,0.79
+932,Ciudad Intenso #932,Solaris,Urbano/Pop,0.82,0.77,0.23,0.92,0.09,0.65
+933,Viento Suave #933,Aura,Rock,0.77,0.38,0.16,0.45,0.28,0.68
+934,Viento Eterno #934,Marea,Acustica,0.16,0.49,0.89,0.46,0.15,0.32
+935,Luz Libre #935,Luna Nova,Lo-Fi Chill,0.1,0.48,0.92,0.33,0.93,0.4
+936,Fuego Suave #936,Vortex,Electronica,0.92,0.88,0.07,0.69,0.53,0.79
+937,Noche Azul #937,Los Andes,Urbano/Pop,0.69,0.78,0.24,0.66,0.07,0.55
+938,Horizonte Electrico #938,Marea,Rock,0.83,0.42,0.02,0.6,0.19,0.81
+939,Ciudad Intenso #939,Los Andes,Acustica,0.27,0.39,0.71,0.25,0.28,0.43
+940,Luz Nocturno #940,Nora Vibe,Lo-Fi Chill,0.16,0.45,0.61,0.21,0.95,0.45
+941,Fuego Perdido #941,Los Andes,Electronica,0.95,0.91,0.03,0.57,0.59,0.78
+942,Pulso Nocturno #942,Vortex,Urbano/Pop,0.81,0.89,0.28,0.74,0.05,0.61
+943,Fuego Nocturno #943,Aura,Rock,0.79,0.47,0.07,0.48,0.28,0.62
+944,Horizonte Azul #944,Aura,Acustica,0.16,0.57,0.82,0.6,0.2,0.5
+945,Ritmo Intenso #945,Eco Urbano,Lo-Fi Chill,0.15,0.74,0.81,0.59,0.92,0.45
+946,Ritmo Electrico #946,Aura,Electronica,0.83,0.89,0.11,0.89,0.7,0.77
+947,Noche Azul #947,Eco Urbano,Urbano/Pop,0.76,0.87,0.24,0.78,0.07,0.55
+948,Noche Azul #948,Los Andes,Rock,0.82,0.57,0.15,0.58,0.12,0.71
+949,Horizonte Perdido #949,Kairo,Acustica,0.26,0.49,0.77,0.58,0.35,0.33
+950,Pulso Electrico #950,Solaris,Lo-Fi Chill,0.2,0.69,0.61,0.52,0.85,0.49
+951,Noche Perdido #951,Aura,Electronica,0.87,0.75,0.02,0.87,0.84,0.94
+952,Ritmo Perdido #952,Eco Urbano,Urbano/Pop,0.87,0.87,0.1,0.82,0.02,0.67
+953,Luz Eterno #953,Kairo,Rock,0.97,0.39,0.04,0.55,0.42,0.66
+954,Viento Suave #954,Boreal,Acustica,0.37,0.39,0.9,0.36,0.1,0.27
+955,Horizonte Azul #955,Marea,Lo-Fi Chill,0.39,0.51,0.9,0.39,0.98,0.36
+956,Sombra Electrico #956,Marea,Electronica,0.88,0.83,0.11,0.8,0.77,0.94
+957,Noche Libre #957,Boreal,Urbano/Pop,0.86,0.92,0.28,0.81,0.02,0.73
+958,Horizonte Libre #958,Marea,Rock,0.82,0.43,0.12,0.52,0.23,0.81
+959,Luz Electrico #959,Nora Vibe,Acustica,0.15,0.56,0.9,0.42,0.17,0.32
+960,Sombra Nocturno #960,Boreal,Lo-Fi Chill,0.25,0.64,0.81,0.36,0.76,0.53
+961,Sombra Azul #961,Kairo,Electronica,0.84,0.81,0.05,0.87,0.73,0.87
+962,Verano Nocturno #962,Luna Nova,Urbano/Pop,0.81,0.96,0.23,0.68,0.01,0.75
+963,Ciudad Eterno #963,Kairo,Rock,0.81,0.49,0.14,0.41,0.34,0.89
+964,Eco Eterno #964,Los Andes,Acustica,0.38,0.49,0.96,0.43,0.23,0.47
+965,Viento Perdido #965,Boreal,Lo-Fi Chill,0.15,0.58,0.84,0.4,0.88,0.52
+966,Orbita Dorado #966,Boreal,Electronica,0.94,0.93,0.13,0.54,0.66,0.94
+967,Eco Dorado #967,Nora Vibe,Urbano/Pop,0.88,0.84,0.13,0.95,0.08,0.55
+968,Fuego Libre #968,Vortex,Rock,0.85,0.44,0.09,0.38,0.17,0.64
+969,Verano Electrico #969,Vortex,Acustica,0.43,0.44,0.93,0.33,0.07,0.25
+970,Luz Dorado #970,Boreal,Lo-Fi Chill,0.23,0.72,0.64,0.45,0.77,0.28
+971,Fuego Dorado #971,Los Andes,Electronica,0.87,0.85,0.08,0.77,0.45,0.76
+972,Noche Azul #972,Luna Nova,Urbano/Pop,0.67,0.87,0.05,0.81,0.1,0.74
+973,Verano Lejano #973,Aura,Rock,0.89,0.45,0.14,0.45,0.23,0.67
+974,Pulso Libre #974,Boreal,Acustica,0.33,0.59,0.94,0.61,0.05,0.46
+975,Sombra Electrico #975,Luna Nova,Lo-Fi Chill,0.28,0.71,0.7,0.48,0.95,0.36
+976,Orbita Lejano #976,Vortex,Electronica,0.88,0.75,0.15,0.88,0.77,0.75
+977,Pulso Eterno #977,Aura,Urbano/Pop,0.82,0.8,0.17,0.86,0.08,0.64
+978,Verano Suave #978,Boreal,Rock,0.82,0.41,0.04,0.53,0.33,0.86
+979,Viento Eterno #979,Kairo,Acustica,0.3,0.33,0.93,0.7,0.35,0.34
+980,Verano Suave #980,Marea,Lo-Fi Chill,0.3,0.52,0.67,0.5,0.91,0.28
+981,Sombra Eterno #981,Kairo,Electronica,0.98,0.78,0.06,0.61,0.72,0.91
+982,Ciudad Suave #982,Kairo,Urbano/Pop,0.88,0.9,0.17,0.88,0.04,0.61
+983,Orbita Azul #983,Los Andes,Rock,0.9,0.46,0.15,0.63,0.25,0.79
+984,Viento Libre #984,Nora Vibe,Acustica,0.22,0.33,0.72,0.29,0.27,0.48
+985,Ritmo Suave #985,Eco Urbano,Lo-Fi Chill,0.21,0.71,0.93,0.43,0.75,0.27
+986,Viento Perdido #986,Boreal,Electronica,0.99,0.78,0.06,0.77,0.76,0.87
+987,Orbita Azul #987,Nora Vibe,Urbano/Pop,0.68,0.75,0.26,0.71,0.08,0.62
+988,Luz Lejano #988,Marea,Rock,0.78,0.44,0.15,0.68,0.43,0.61
+989,Pulso Dorado #989,Vortex,Acustica,0.45,0.34,0.98,0.57,0.19,0.45
+990,Verano Dorado #990,Boreal,Lo-Fi Chill,0.12,0.69,0.65,0.49,0.95,0.53
+991,Luz Eterno #991,Kairo,Electronica,0.96,0.88,0.05,0.83,0.81,0.79
+992,Noche Intenso #992,Boreal,Urbano/Pop,0.73,0.91,0.3,0.87,0.05,0.68
+993,Horizonte Dorado #993,Nora Vibe,Rock,0.91,0.51,0.03,0.45,0.42,0.86
+994,Noche Dorado #994,Marea,Acustica,0.35,0.47,0.82,0.47,0.32,0.26
+995,Ritmo Perdido #995,Luna Nova,Lo-Fi Chill,0.21,0.71,0.64,0.51,0.96,0.36
+996,Sombra Electrico #996,Luna Nova,Electronica,0.82,0.94,0.04,0.52,0.84,0.91
+997,Orbita Libre #997,Kairo,Urbano/Pop,0.81,0.84,0.06,0.68,0.05,0.72
+998,Eco Libre #998,Los Andes,Rock,0.93,0.61,0.13,0.42,0.36,0.71
+999,Fuego Suave #999,Los Andes,Acustica,0.19,0.49,0.95,0.35,0.23,0.5
+1000,Verano Dorado #1000,Los Andes,Lo-Fi Chill,0.34,0.5,0.77,0.46,0.85,0.42
+1001,Fuego Nocturno #1001,Los Andes,Electronica,0.94,0.92,0.09,0.66,0.72,0.84
+1002,Viento Intenso #1002,Marea,Urbano/Pop,0.67,0.94,0.18,0.89,0.07,0.74
+1003,Luz Suave #1003,Kairo,Rock,0.95,0.56,0.01,0.5,0.23,0.61
+1004,Orbita Perdido #1004,Kairo,Acustica,0.18,0.38,0.91,0.29,0.09,0.29
+1005,Viento Electrico #1005,Boreal,Lo-Fi Chill,0.39,0.65,0.69,0.22,0.98,0.52
+1006,Horizonte Intenso #1006,Marea,Electronica,0.83,0.82,0.05,0.86,0.85,0.9
+1007,Viento Perdido #1007,Los Andes,Urbano/Pop,0.82,0.76,0.06,0.65,0.09,0.6
+1008,Eco Azul #1008,Vortex,Rock,0.8,0.46,0.03,0.58,0.13,0.68
+1009,Sombra Electrico #1009,Boreal,Acustica,0.29,0.58,0.89,0.67,0.09,0.26
+1010,Ciudad Dorado #1010,Nora Vibe,Lo-Fi Chill,0.31,0.62,0.83,0.4,0.79,0.5
+1011,Pulso Libre #1011,Boreal,Electronica,0.8,0.85,0.02,0.55,0.45,0.88
+1012,Fuego Nocturno #1012,Los Andes,Urbano/Pop,0.74,0.83,0.12,0.9,0.03,0.55
+1013,Sombra Perdido #1013,Boreal,Rock,0.97,0.58,0.03,0.54,0.45,0.78
+1014,Verano Suave #1014,Vortex,Acustica,0.25,0.47,0.78,0.37,0.08,0.21
+1015,Pulso Libre #1015,Kairo,Lo-Fi Chill,0.2,0.67,0.94,0.41,0.89,0.5
+1016,Verano Azul #1016,Kairo,Electronica,0.85,0.87,0.11,0.76,0.46,0.89
+1017,Horizonte Eterno #1017,Aura,Urbano/Pop,0.83,0.81,0.2,0.85,0.03,0.8
+1018,Verano Intenso #1018,Solaris,Rock,0.81,0.48,0.19,0.7,0.43,0.69
+1019,Fuego Dorado #1019,Boreal,Acustica,0.38,0.55,0.88,0.28,0.12,0.23
+1020,Orbita Eterno #1020,Los Andes,Lo-Fi Chill,0.32,0.62,0.77,0.55,0.98,0.38
+1021,Viento Electrico #1021,Marea,Electronica,0.89,0.87,0.1,0.71,0.46,0.75
+1022,Luz Eterno #1022,Boreal,Urbano/Pop,0.83,0.92,0.11,0.86,0.1,0.76
+1023,Viento Azul #1023,Luna Nova,Rock,0.89,0.64,0.14,0.7,0.31,0.67
+1024,Fuego Nocturno #1024,Kairo,Acustica,0.3,0.59,0.82,0.42,0.16,0.23
+1025,Ciudad Perdido #1025,Vortex,Lo-Fi Chill,0.36,0.71,0.7,0.39,0.81,0.25
+1026,Ciudad Azul #1026,Boreal,Electronica,0.84,0.78,0.14,0.76,0.77,0.76
+1027,Verano Azul #1027,Marea,Urbano/Pop,0.66,0.75,0.17,0.7,0.02,0.64
+1028,Ritmo Electrico #1028,Boreal,Rock,0.83,0.38,0.1,0.34,0.31,0.65
+1029,Fuego Lejano #1029,Luna Nova,Acustica,0.2,0.5,0.76,0.43,0.14,0.33
+1030,Eco Intenso #1030,Solaris,Lo-Fi Chill,0.13,0.58,0.89,0.26,0.83,0.38
+1031,Pulso Perdido #1031,Los Andes,Electronica,0.84,0.71,0.07,0.8,0.81,0.79
+1032,Luz Lejano #1032,Solaris,Urbano/Pop,0.68,0.86,0.17,0.84,0.02,0.74
+1033,Sombra Intenso #1033,Boreal,Rock,0.78,0.64,0.16,0.36,0.24,0.6
+1034,Ciudad Perdido #1034,Luna Nova,Acustica,0.35,0.4,0.97,0.58,0.18,0.29
+1035,Verano Suave #1035,Boreal,Lo-Fi Chill,0.17,0.5,0.78,0.3,0.93,0.51
+1036,Ritmo Perdido #1036,Boreal,Electronica,0.84,0.88,0.12,0.78,0.63,0.79
+1037,Orbita Electrico #1037,Nora Vibe,Urbano/Pop,0.68,0.84,0.12,0.67,0.02,0.55
+1038,Luz Suave #1038,Luna Nova,Rock,0.84,0.51,0.14,0.74,0.19,0.73
+1039,Noche Intenso #1039,Boreal,Acustica,0.34,0.39,0.78,0.38,0.16,0.33
+1040,Pulso Eterno #1040,Kairo,Lo-Fi Chill,0.11,0.47,0.86,0.28,0.86,0.52
+1041,Fuego Libre #1041,Kairo,Electronica,0.85,0.82,0.06,0.54,0.7,0.91
+1042,Eco Nocturno #1042,Aura,Urbano/Pop,0.84,0.83,0.24,0.79,0.04,0.71
+1043,Luz Azul #1043,Boreal,Rock,0.77,0.38,0.13,0.57,0.12,0.89
+1044,Ciudad Perdido #1044,Nora Vibe,Acustica,0.36,0.58,0.72,0.5,0.15,0.42
+1045,Luz Intenso #1045,Kairo,Lo-Fi Chill,0.11,0.51,0.79,0.3,0.96,0.51
+1046,Viento Nocturno #1046,Aura,Electronica,0.89,0.88,0.14,0.53,0.59,0.97
+1047,Viento Eterno #1047,Kairo,Urbano/Pop,0.8,0.91,0.08,0.62,0.06,0.75
+1048,Ritmo Perdido #1048,Boreal,Rock,0.86,0.51,0.11,0.33,0.28,0.75
+1049,Viento Libre #1049,Boreal,Acustica,0.33,0.36,0.7,0.51,0.23,0.2
+1050,Viento Lejano #1050,Vortex,Lo-Fi Chill,0.31,0.61,0.71,0.29,0.92,0.42
+1051,Eco Perdido #1051,Luna Nova,Electronica,0.9,0.77,0.1,0.88,0.52,0.78
+1052,Noche Perdido #1052,Nora Vibe,Urbano/Pop,0.78,0.75,0.14,0.81,0.04,0.57
+1053,Ritmo Intenso #1053,Solaris,Rock,0.92,0.47,0.13,0.45,0.12,0.84
+1054,Pulso Perdido #1054,Solaris,Acustica,0.2,0.59,0.85,0.69,0.28,0.43
+1055,Fuego Libre #1055,Solaris,Lo-Fi Chill,0.36,0.64,0.79,0.53,0.8,0.33
+1056,Orbita Libre #1056,Kairo,Electronica,0.88,0.88,0.07,0.56,0.62,0.87
+1057,Verano Electrico #1057,Kairo,Urbano/Pop,0.7,0.86,0.23,0.83,0.01,0.59
+1058,Eco Libre #1058,Eco Urbano,Rock,0.79,0.39,0.09,0.5,0.36,0.72
+1059,Ritmo Intenso #1059,Kairo,Acustica,0.37,0.54,0.87,0.42,0.06,0.45
+1060,Ciudad Eterno #1060,Kairo,Lo-Fi Chill,0.17,0.48,0.65,0.45,0.75,0.54
+1061,Fuego Intenso #1061,Aura,Electronica,0.96,0.72,0.03,0.8,0.8,0.95
+1062,Horizonte Nocturno #1062,Marea,Urbano/Pop,0.69,0.76,0.22,0.82,0.02,0.76
+1063,Fuego Intenso #1063,Solaris,Rock,0.77,0.62,0.09,0.3,0.19,0.67
+1064,Sombra Electrico #1064,Aura,Acustica,0.35,0.37,0.95,0.42,0.32,0.45
+1065,Fuego Lejano #1065,Kairo,Lo-Fi Chill,0.4,0.52,0.93,0.31,0.77,0.35
+1066,Pulso Suave #1066,Luna Nova,Electronica,0.91,0.74,0.08,0.74,0.71,0.79
+1067,Ciudad Dorado #1067,Eco Urbano,Urbano/Pop,0.85,0.83,0.08,0.92,0.07,0.78
+1068,Ritmo Suave #1068,Luna Nova,Rock,0.95,0.64,0.16,0.37,0.16,0.73
+1069,Verano Suave #1069,Los Andes,Acustica,0.32,0.59,0.78,0.29,0.35,0.25
+1070,Sombra Nocturno #1070,Aura,Lo-Fi Chill,0.25,0.59,0.94,0.44,0.9,0.29
+1071,Ciudad Perdido #1071,Boreal,Electronica,0.88,0.82,0.08,0.71,0.77,0.84
+1072,Orbita Libre #1072,Vortex,Urbano/Pop,0.79,0.91,0.24,0.85,0.03,0.55
+1073,Noche Nocturno #1073,Vortex,Rock,0.86,0.39,0.03,0.71,0.24,0.85
+1074,Eco Dorado #1074,Marea,Acustica,0.19,0.56,0.97,0.66,0.12,0.45
+1075,Noche Electrico #1075,Los Andes,Lo-Fi Chill,0.39,0.66,0.73,0.21,0.98,0.36
+1076,Ritmo Suave #1076,Eco Urbano,Electronica,0.81,0.91,0.13,0.51,0.56,0.77
+1077,Fuego Eterno #1077,Eco Urbano,Urbano/Pop,0.86,0.85,0.24,0.76,0.02,0.68
+1078,Horizonte Lejano #1078,Boreal,Rock,0.92,0.48,0.13,0.31,0.14,0.62
+1079,Ciudad Eterno #1079,Eco Urbano,Acustica,0.38,0.45,0.7,0.62,0.25,0.46
+1080,Viento Dorado #1080,Eco Urbano,Lo-Fi Chill,0.25,0.66,0.75,0.26,0.98,0.41
+1081,Eco Perdido #1081,Boreal,Electronica,0.92,0.75,0.04,0.8,0.65,0.95
+1082,Ritmo Lejano #1082,Marea,Urbano/Pop,0.73,0.9,0.26,0.66,0.08,0.71
+1083,Luz Dorado #1083,Los Andes,Rock,0.77,0.46,0.16,0.45,0.2,0.65
+1084,Fuego Suave #1084,Nora Vibe,Acustica,0.33,0.53,0.79,0.5,0.24,0.21
+1085,Horizonte Suave #1085,Eco Urbano,Lo-Fi Chill,0.27,0.62,0.88,0.22,0.83,0.53
+1086,Noche Nocturno #1086,Solaris,Electronica,0.98,0.83,0.05,0.66,0.56,0.78
+1087,Ciudad Suave #1087,Aura,Urbano/Pop,0.75,0.92,0.08,0.88,0.02,0.7
+1088,Sombra Lejano #1088,Eco Urbano,Rock,0.95,0.36,0.04,0.61,0.13,0.79
+1089,Ritmo Perdido #1089,Nora Vibe,Acustica,0.39,0.5,0.92,0.32,0.34,0.35
+1090,Ritmo Azul #1090,Vortex,Lo-Fi Chill,0.38,0.55,0.87,0.34,0.84,0.51
+1091,Sombra Eterno #1091,Boreal,Electronica,0.85,0.95,0.09,0.88,0.66,0.99
+1092,Fuego Eterno #1092,Kairo,Urbano/Pop,0.84,0.82,0.27,0.88,0.09,0.67
+1093,Verano Nocturno #1093,Kairo,Rock,0.96,0.4,0.06,0.46,0.14,0.65
+1094,Verano Dorado #1094,Marea,Acustica,0.44,0.53,0.82,0.67,0.33,0.49
+1095,Verano Eterno #1095,Aura,Lo-Fi Chill,0.36,0.57,0.9,0.57,0.78,0.36
+1096,Orbita Nocturno #1096,Aura,Electronica,0.82,0.8,0.07,0.85,0.85,0.76
+1097,Ciudad Eterno #1097,Nora Vibe,Urbano/Pop,0.82,0.88,0.09,0.64,0.04,0.69
+1098,Fuego Perdido #1098,Boreal,Rock,0.95,0.55,0.08,0.51,0.31,0.85
+1099,Fuego Suave #1099,Kairo,Acustica,0.37,0.58,0.96,0.6,0.11,0.3
+1100,Pulso Nocturno #1100,Eco Urbano,Lo-Fi Chill,0.25,0.66,0.77,0.31,0.76,0.3
+1101,Verano Electrico #1101,Nora Vibe,Electronica,0.86,0.71,0.09,0.65,0.82,0.84
+1102,Sombra Lejano #1102,Nora Vibe,Urbano/Pop,0.66,0.95,0.29,0.84,0.03,0.71
+1103,Fuego Electrico #1103,Los Andes,Rock,0.81,0.37,0.18,0.5,0.27,0.66
+1104,Horizonte Electrico #1104,Luna Nova,Acustica,0.18,0.57,0.8,0.59,0.1,0.3
+1105,Sombra Lejano #1105,Marea,Lo-Fi Chill,0.26,0.69,0.94,0.37,0.97,0.42
+1106,Noche Intenso #1106,Eco Urbano,Electronica,0.84,0.88,0.09,0.56,0.7,0.95
+1107,Ritmo Nocturno #1107,Luna Nova,Urbano/Pop,0.69,0.86,0.09,0.9,0.02,0.79
+1108,Sombra Dorado #1108,Vortex,Rock,0.92,0.65,0.19,0.69,0.35,0.79
+1109,Orbita Suave #1109,Luna Nova,Acustica,0.22,0.59,0.82,0.5,0.1,0.31
+1110,Pulso Perdido #1110,Nora Vibe,Lo-Fi Chill,0.39,0.62,0.61,0.53,0.75,0.52
+1111,Viento Suave #1111,Marea,Electronica,0.92,0.81,0.07,0.64,0.64,0.88
+1112,Pulso Suave #1112,Kairo,Urbano/Pop,0.76,0.84,0.19,0.66,0.05,0.62
+1113,Ciudad Libre #1113,Solaris,Rock,0.91,0.63,0.18,0.34,0.14,0.85
+1114,Fuego Eterno #1114,Eco Urbano,Acustica,0.43,0.33,0.91,0.53,0.21,0.39
+1115,Viento Azul #1115,Luna Nova,Lo-Fi Chill,0.3,0.71,0.67,0.51,0.88,0.28
+1116,Verano Suave #1116,Aura,Electronica,0.98,0.93,0.07,0.83,0.72,0.93
+1117,Noche Nocturno #1117,Nora Vibe,Urbano/Pop,0.78,0.81,0.21,0.71,0.09,0.78
+1118,Ciudad Perdido #1118,Luna Nova,Rock,0.96,0.47,0.01,0.37,0.25,0.85
+1119,Ritmo Azul #1119,Aura,Acustica,0.25,0.59,0.98,0.36,0.34,0.26
+1120,Ciudad Libre #1120,Luna Nova,Lo-Fi Chill,0.34,0.62,0.65,0.45,0.98,0.3
+1121,Pulso Intenso #1121,Kairo,Electronica,0.88,0.72,0.12,0.7,0.68,0.94
+1122,Ciudad Dorado #1122,Vortex,Urbano/Pop,0.69,0.82,0.07,0.61,0.01,0.74
+1123,Eco Eterno #1123,Eco Urbano,Rock,0.91,0.63,0.02,0.47,0.4,0.64
+1124,Verano Nocturno #1124,Kairo,Acustica,0.22,0.57,0.78,0.49,0.12,0.43
+1125,Sombra Dorado #1125,Luna Nova,Lo-Fi Chill,0.18,0.73,0.82,0.46,0.89,0.28
+1126,Verano Azul #1126,Los Andes,Electronica,0.82,0.77,0.14,0.54,0.62,0.84
+1127,Luz Libre #1127,Los Andes,Urbano/Pop,0.77,0.76,0.07,0.94,0.02,0.72
+1128,Sombra Nocturno #1128,Marea,Rock,0.94,0.4,0.01,0.38,0.33,0.78
+1129,Noche Suave #1129,Aura,Acustica,0.45,0.45,0.87,0.5,0.1,0.42
+1130,Fuego Perdido #1130,Eco Urbano,Lo-Fi Chill,0.11,0.46,0.78,0.26,0.96,0.28
+1131,Luz Eterno #1131,Aura,Electronica,0.83,0.72,0.11,0.55,0.52,0.8
+1132,Fuego Nocturno #1132,Vortex,Urbano/Pop,0.81,0.86,0.25,0.75,0.1,0.78
+1133,Horizonte Electrico #1133,Nora Vibe,Rock,0.91,0.62,0.06,0.48,0.33,0.83
+1134,Horizonte Electrico #1134,Nora Vibe,Acustica,0.44,0.45,0.95,0.44,0.27,0.44
+1135,Orbita Suave #1135,Eco Urbano,Lo-Fi Chill,0.21,0.51,0.72,0.56,0.95,0.38
+1136,Noche Intenso #1136,Solaris,Electronica,0.91,0.77,0.13,0.76,0.83,0.83
+1137,Noche Suave #1137,Kairo,Urbano/Pop,0.85,0.85,0.1,0.69,0.03,0.64
+1138,Eco Nocturno #1138,Los Andes,Rock,0.75,0.56,0.15,0.4,0.33,0.7
+1139,Luz Intenso #1139,Los Andes,Acustica,0.27,0.48,0.85,0.3,0.13,0.38
+1140,Ciudad Suave #1140,Eco Urbano,Lo-Fi Chill,0.37,0.58,0.86,0.33,0.83,0.31
+1141,Verano Lejano #1141,Luna Nova,Electronica,0.99,0.81,0.03,0.57,0.55,0.84
+1142,Orbita Eterno #1142,Solaris,Urbano/Pop,0.65,0.93,0.19,0.6,0.05,0.58
+1143,Sombra Eterno #1143,Vortex,Rock,0.96,0.36,0.13,0.33,0.14,0.84
+1144,Ritmo Dorado #1144,Solaris,Acustica,0.25,0.4,0.72,0.6,0.2,0.21
+1145,Horizonte Lejano #1145,Marea,Lo-Fi Chill,0.35,0.74,0.64,0.35,0.9,0.26
+1146,Noche Eterno #1146,Kairo,Electronica,0.82,0.78,0.11,0.67,0.48,0.8
+1147,Pulso Intenso #1147,Luna Nova,Urbano/Pop,0.88,0.95,0.11,0.87,0.02,0.79
+1148,Fuego Dorado #1148,Aura,Rock,0.91,0.59,0.08,0.61,0.47,0.78
+1149,Fuego Electrico #1149,Aura,Acustica,0.41,0.53,0.95,0.68,0.17,0.33
+1150,Fuego Intenso #1150,Vortex,Lo-Fi Chill,0.17,0.59,0.77,0.31,0.94,0.39
+1151,Fuego Dorado #1151,Solaris,Electronica,0.94,0.79,0.13,0.6,0.69,0.96
+1152,Ritmo Suave #1152,Los Andes,Urbano/Pop,0.89,0.76,0.05,0.68,0.08,0.6
+1153,Fuego Nocturno #1153,Nora Vibe,Rock,0.94,0.58,0.11,0.44,0.48,0.81
+1154,Ciudad Electrico #1154,Vortex,Acustica,0.18,0.34,0.96,0.42,0.19,0.39
+1155,Luz Libre #1155,Nora Vibe,Lo-Fi Chill,0.12,0.58,0.84,0.58,0.89,0.28
+1156,Verano Suave #1156,Los Andes,Electronica,0.85,0.92,0.04,0.51,0.7,0.86
+1157,Horizonte Suave #1157,Vortex,Urbano/Pop,0.67,0.85,0.09,0.78,0.06,0.56
+1158,Horizonte Nocturno #1158,Los Andes,Rock,0.76,0.46,0.19,0.39,0.18,0.65
+1159,Horizonte Intenso #1159,Eco Urbano,Acustica,0.3,0.43,0.89,0.54,0.34,0.27
+1160,Noche Eterno #1160,Eco Urbano,Lo-Fi Chill,0.18,0.47,0.64,0.29,0.9,0.46
+1161,Sombra Libre #1161,Los Andes,Electronica,0.84,0.91,0.11,0.7,0.48,0.8
+1162,Ciudad Dorado #1162,Eco Urbano,Urbano/Pop,0.72,0.75,0.1,0.92,0.07,0.73
+1163,Ritmo Perdido #1163,Kairo,Rock,0.82,0.37,0.05,0.7,0.16,0.6
+1164,Verano Libre #1164,Aura,Acustica,0.16,0.59,0.95,0.33,0.28,0.2
+1165,Pulso Lejano #1165,Eco Urbano,Lo-Fi Chill,0.1,0.71,0.77,0.22,0.75,0.45
+1166,Horizonte Perdido #1166,Vortex,Electronica,0.9,0.89,0.12,0.54,0.76,0.83
+1167,Verano Nocturno #1167,Vortex,Urbano/Pop,0.71,0.86,0.14,0.6,0.04,0.73
+1168,Viento Azul #1168,Marea,Rock,0.78,0.56,0.15,0.31,0.49,0.86
+1169,Ciudad Electrico #1169,Aura,Acustica,0.3,0.37,0.91,0.69,0.16,0.42
+1170,Luz Libre #1170,Los Andes,Lo-Fi Chill,0.39,0.71,0.84,0.56,0.86,0.54
+1171,Viento Electrico #1171,Solaris,Electronica,0.97,0.79,0.06,0.74,0.83,0.82
+1172,Luz Eterno #1172,Eco Urbano,Urbano/Pop,0.78,0.83,0.2,0.75,0.05,0.79
+1173,Pulso Dorado #1173,Los Andes,Rock,0.97,0.5,0.14,0.51,0.16,0.89
+1174,Orbita Intenso #1174,Kairo,Acustica,0.24,0.39,0.92,0.26,0.06,0.28
+1175,Orbita Suave #1175,Luna Nova,Lo-Fi Chill,0.25,0.45,0.72,0.53,0.76,0.29
+1176,Horizonte Intenso #1176,Vortex,Electronica,0.83,0.72,0.05,0.9,0.49,0.89
+1177,Fuego Dorado #1177,Nora Vibe,Urbano/Pop,0.66,0.96,0.11,0.84,0.04,0.65
+1178,Fuego Dorado #1178,Solaris,Rock,0.89,0.4,0.09,0.69,0.42,0.64
+1179,Luz Dorado #1179,Kairo,Acustica,0.27,0.36,0.79,0.38,0.33,0.34
+1180,Eco Libre #1180,Boreal,Lo-Fi Chill,0.13,0.61,0.84,0.4,0.91,0.36
+1181,Pulso Libre #1181,Marea,Electronica,0.88,0.8,0.01,0.72,0.83,0.85
+1182,Eco Azul #1182,Solaris,Urbano/Pop,0.85,0.88,0.14,0.82,0.09,0.77
+1183,Noche Libre #1183,Kairo,Rock,0.84,0.35,0.16,0.69,0.28,0.62
+1184,Noche Dorado #1184,Los Andes,Acustica,0.25,0.33,0.78,0.47,0.15,0.22
+1185,Ritmo Azul #1185,Vortex,Lo-Fi Chill,0.32,0.47,0.67,0.26,0.93,0.4
+1186,Luz Electrico #1186,Solaris,Electronica,0.92,0.88,0.14,0.82,0.68,0.8
+1187,Fuego Eterno #1187,Kairo,Urbano/Pop,0.8,0.78,0.07,0.67,0.05,0.76
+1188,Verano Libre #1188,Luna Nova,Rock,0.96,0.44,0.1,0.38,0.19,0.85
+1189,Horizonte Azul #1189,Marea,Acustica,0.41,0.49,0.82,0.54,0.11,0.45
+1190,Ciudad Perdido #1190,Kairo,Lo-Fi Chill,0.25,0.66,0.67,0.39,0.82,0.28
+1191,Orbita Lejano #1191,Aura,Electronica,0.93,0.8,0.11,0.54,0.59,0.85
+1192,Noche Dorado #1192,Marea,Urbano/Pop,0.68,0.84,0.2,0.61,0.07,0.71
+1193,Verano Eterno #1193,Aura,Rock,0.97,0.49,0.15,0.42,0.49,0.71
+1194,Viento Perdido #1194,Aura,Acustica,0.42,0.46,0.84,0.33,0.1,0.4
+1195,Orbita Nocturno #1195,Marea,Lo-Fi Chill,0.31,0.69,0.7,0.51,0.82,0.37
+1196,Ciudad Lejano #1196,Boreal,Electronica,0.98,0.85,0.04,0.78,0.63,0.91
+1197,Horizonte Electrico #1197,Aura,Urbano/Pop,0.8,0.88,0.2,0.89,0.02,0.56
+1198,Ritmo Electrico #1198,Nora Vibe,Rock,0.77,0.38,0.19,0.51,0.4,0.89
+1199,Ritmo Perdido #1199,Los Andes,Acustica,0.42,0.35,0.95,0.59,0.18,0.22
+1200,Orbita Dorado #1200,Los Andes,Lo-Fi Chill,0.11,0.67,0.75,0.35,0.9,0.26
